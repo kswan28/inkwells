@@ -470,7 +470,7 @@ struct WordList {
         "snow", "freeze", "melt", "drift", "swirl", "tumble", "sparkle", "glisten",
         "twinkle", "shimmer", "glow", "shiver", "bundle", "snuggle", "cuddle", "warm",
         "sip", "stir", "bake", "knit", "sled", "skate", "glide", "slide",
-        "ski", "build", "roll", "stomp", "crunch", "hush", "whisper", "dream",
+        "ski", "build", "pack", "stomp", "crunch", "hush", "whisper", "dream",
         "wish", "hope", "begin", "start", "plan", "grow", "try", "reach",
         "climb", "wander", "explore", "nap", "rest", "read", "write", "listen",
         "breathe", "wake", "hibernate", "gather", "share", "count", "hum"
@@ -491,15 +491,15 @@ struct WordList {
         "dreamily", "cozily", "snugly", "warmly", "brightly", "crisply", "briskly", "lightly",
         "gracefully", "freshly", "newly", "hopefully", "bravely", "boldly", "eagerly", "steadily",
         "patiently", "cheerfully", "happily", "joyfully", "playfully", "merrily", "lazily", "carefully",
-        "kindly", "wisely", "tenderly", "frostily"
+        "kindly", "wisely", "tenderly", "glowingly"
     ]
 
     static let lovenouns = [
         "heart", "valentine", "card", "note", "letter", "envelope", "stamp", "mailbox",
         "sticker", "glitter", "ribbon", "bow", "lace", "doily", "crayon", "marker",
-        "paper", "scissors", "glue", "rose", "tulip", "daisy", "bouquet", "petal",
+        "paper", "tape", "glue", "rose", "tulip", "daisy", "bouquet", "petal",
         "garden", "cupcake", "cookie", "candy", "chocolate", "lollipop", "frosting", "sprinkles",
-        "cherry pie", "strawberry", "raspberry", "jam", "honey", "cocoa", "hug", "smile",
+        "pie", "strawberry", "raspberry", "jam", "honey", "cocoa", "hug", "smile",
         "giggle", "friend", "buddy", "pal", "best friend", "pen pal", "classmate", "family",
         "sister", "brother", "grandma", "grandpa", "mom", "dad", "neighbor", "puppy",
         "kitten", "teddy bear", "bunny", "lovebird", "dove", "kindness", "friendship", "sunshine",
@@ -511,11 +511,11 @@ struct WordList {
     static let loveverbs = [
         "love", "like", "adore", "cherish", "treasure", "hug", "cuddle", "snuggle",
         "smile", "giggle", "laugh", "share", "give", "send", "mail", "write",
-        "sign", "fold", "cut", "glue", "decorate", "draw", "color", "sprinkle",
+        "sign", "fold", "craft", "glue", "decorate", "draw", "color", "sprinkle",
         "bake", "frost", "wrap", "gift", "surprise", "help", "care", "thank",
         "cheer", "comfort", "include", "invite", "welcome", "play", "sing", "dance",
-        "twirl", "skip", "wave", "hold", "join", "bloom", "blush", "sparkle",
-        "shine", "glow", "beam", "flutter", "swoon", "wish", "remember", "forgive"
+        "twirl", "skip", "wave", "hold", "join", "bloom", "paint", "sparkle",
+        "shine", "glow", "beam", "flutter", "doodle", "wish", "remember", "forgive"
     ]
 
     static let loveadjectives = [
@@ -523,7 +523,7 @@ struct WordList {
         "cheerful", "joyful", "happy", "giddy", "bubbly", "bright", "warm", "cozy",
         "cuddly", "soft", "fuzzy", "tender", "dear", "precious", "special", "darling",
         "adorable", "cute", "tiny", "little", "pink", "red", "rosy", "scarlet",
-        "crimson", "blushing", "glittery", "sparkly", "shiny", "frilly", "lacy", "heart-shaped",
+        "crimson", "dainty", "glittery", "sparkly", "shiny", "frilly", "lacy", "heart-shaped",
         "sugary", "sugared", "frosted", "homemade", "handmade", "secret", "true", "best",
         "brave", "generous", "helpful", "grateful", "perfect", "merry", "silly", "fluttery"
     ]
@@ -531,7 +531,7 @@ struct WordList {
     static let loveadverbs = [
         "lovingly", "kindly", "sweetly", "gently", "tenderly", "warmly", "softly", "dearly",
         "fondly", "happily", "cheerfully", "joyfully", "gladly", "brightly", "playfully", "giddily",
-        "shyly", "bravely", "truly", "deeply", "always", "forever", "wholeheartedly", "generously",
+        "shyly", "bravely", "truly", "deeply", "faithfully", "patiently", "wholeheartedly", "generously",
         "thoughtfully", "carefully", "proudly", "gratefully", "sincerely", "honestly", "cozily", "merrily",
         "secretly", "quietly", "politely", "lightly"
     ]
@@ -547,40 +547,40 @@ struct WordList {
         "daisy", "bumblebee", "butterfly", "dragonfly", "firefly", "cricket", "frog", "meadow",
         "tent", "campfire", "s'more", "marshmallow", "lantern", "flashlight", "trail", "backpack",
         "map", "compass", "kite", "bicycle", "vacation", "road trip", "postcard", "suitcase",
-        "fireworks", "parade", "breeze", "cloud", "sky", "stars"
+        "fireworks", "parade", "breeze", "cloud", "sky", "star"
     ]
 
     static let summerverbs = [
         "swim", "splash", "dive", "float", "paddle", "surf", "sail", "row",
-        "drift", "wade", "dig", "build", "bury", "collect", "wander", "stroll",
+        "drift", "wade", "dig", "build", "scoop", "collect", "wander", "stroll",
         "run", "race", "skip", "hop", "jump", "climb", "hike", "camp",
         "explore", "discover", "roam", "bike", "fly", "soar", "chase", "catch",
         "glow", "shine", "sparkle", "twinkle", "blaze", "sizzle", "melt", "drip",
-        "sip", "slurp", "lick", "munch", "picnic", "grill", "toast", "nap",
+        "sip", "slurp", "share", "munch", "picnic", "grill", "roast", "nap",
         "lounge", "relax", "sway", "swing", "giggle", "laugh", "play", "dream",
         "bloom", "buzz", "chirp"
     ]
 
     static let summeradjectives = [
-        "sunny", "bright", "golden", "warm", "hot", "toasty", "sandy", "salty",
-        "breezy", "wavy", "splashy", "wet", "drippy", "cool", "icy", "frosty",
+        "sunny", "bright", "golden", "warm", "balmy", "toasty", "sandy", "salty",
+        "breezy", "wavy", "splashy", "dewy", "drippy", "cool", "icy", "frosty",
         "fresh", "juicy", "sticky", "sweet", "tangy", "fizzy", "bubbly", "lazy",
         "sleepy", "slow", "long", "endless", "wild", "free", "happy", "cheerful",
         "playful", "carefree", "merry", "bold", "brave", "blue", "turquoise", "green",
         "leafy", "grassy", "blooming", "buzzing", "glowing", "twinkly", "starry", "dreamy",
-        "sunburnt", "freckled", "barefoot", "summery", "tropical", "shady", "smooth", "shiny"
+        "sparkly", "freckled", "barefoot", "summery", "tropical", "shady", "smooth", "shiny"
     ]
 
     static let summeradverbs = [
         "lazily", "slowly", "softly", "gently", "sleepily", "dreamily", "happily", "cheerfully",
         "joyfully", "merrily", "playfully", "freely", "wildly", "boldly", "bravely", "brightly",
         "warmly", "sunnily", "breezily", "swiftly", "quickly", "eagerly", "gladly", "giddily",
-        "loudly", "quietly", "calmly", "peacefully", "smoothly", "lightly", "gracefully", "endlessly",
-        "sweetly", "coolly"
+        "loudly", "quietly", "calmly", "peacefully", "smoothly", "lightly", "gracefully", "breathlessly",
+        "endlessly", "brilliantly", "sweetly", "coolly"
     ]
 
     static let autumnnouns = [
-        "autumn", "fall", "leaf", "leaves", "acorn", "pinecone", "branch", "twig",
+        "autumn", "fall", "leaf", "harvest", "acorn", "pinecone", "branch", "twig",
         "maple", "oak", "birch", "forest", "woods", "trail", "path", "puddle",
         "rain", "breeze", "wind", "cloud", "fog", "mist", "moon", "harvest moon",
         "apple", "orchard", "pumpkin", "squash", "gourd", "corn", "hay", "hayride",
@@ -596,8 +596,8 @@ struct WordList {
     static let autumnverbs = [
         "fall", "drift", "float", "tumble", "twirl", "swirl", "spin", "flutter",
         "rustle", "crunch", "crackle", "crinkle", "rake", "pile", "jump", "leap",
-        "kick", "stomp", "scatter", "gather", "collect", "pick", "harvest", "bake",
-        "stir", "sip", "munch", "nibble", "carve", "learn", "read", "write",
+        "shuffle", "stomp", "scatter", "gather", "collect", "pick", "harvest", "bake",
+        "stir", "sip", "munch", "nibble", "pour", "learn", "read", "write",
         "draw", "study", "count", "spell", "think", "wonder", "ask", "listen",
         "share", "wave", "walk", "wander", "hike", "explore", "bundle", "snuggle",
         "cuddle", "change", "turn", "glow", "fade", "rest", "migrate", "hum",
@@ -610,7 +610,7 @@ struct WordList {
         "leafy", "breezy", "windy", "chilly", "cool", "brisk", "misty", "foggy",
         "rainy", "cloudy", "cozy", "snug", "warm", "woolly", "fuzzy", "plaid",
         "toasty", "spicy", "sweet", "juicy", "ripe", "fresh", "new", "bright",
-        "curious", "clever", "eager", "ready", "busy", "neat", "sharp", "smart",
+        "curious", "clever", "eager", "ready", "busy", "neat", "tidy", "smart",
         "quiet", "gentle", "calm", "mellow", "sleepy", "wild", "colorful", "bountiful",
         "tall"
     ]
@@ -625,15 +625,15 @@ struct WordList {
 
     static let gratefulnouns = [
         "thanks", "gratitude", "harvest", "pie", "pumpkin", "apple", "pecan", "cranberry",
-        "squash", "gourd", "corn", "potato", "gravy", "bread", "roll", "cornbread",
-        "biscuit", "butter", "honey", "cinnamon", "nutmeg", "maple", "cider", "feast",
-        "table", "tablecloth", "napkin", "plate", "bowl", "platter", "spoon", "candle",
+        "squash", "gourd", "corn", "potato", "gravy", "bread", "muffin", "cornbread",
+        "biscuit", "butter", "honey", "cinnamon", "nutmeg", "maple", "cocoa", "feast",
+        "table", "tablecloth", "napkin", "plate", "bowl", "platter", "ladle", "candle",
         "centerpiece", "basket", "cornucopia", "wheat", "field", "farm", "barn", "orchard",
         "garden", "kitchen", "oven", "recipe", "apron", "dessert", "whipped cream", "leftovers",
         "family", "grandma", "grandpa", "cousin", "aunt", "uncle", "neighbor", "friend",
         "guest", "host", "home", "porch", "door", "chair", "fireplace", "blanket",
         "sweater", "story", "memory", "laughter", "hug", "smile", "heart", "kindness",
-        "welcome", "invitation", "tradition", "parade", "leaf", "acorn", "November", "blessing",
+        "welcome", "invitation", "tradition", "parade", "leaf", "acorn", "November", "togetherness",
         "nap", "game"
     ]
 
@@ -641,27 +641,27 @@ struct WordList {
         "thank", "share", "give", "gather", "welcome", "invite", "host", "visit",
         "travel", "hug", "greet", "bake", "cook", "roast", "stir", "mash",
         "whisk", "knead", "baste", "taste", "savor", "serve", "pass", "set",
-        "carve", "feast", "nibble", "munch", "gobble", "eat", "smile", "laugh",
+        "pour", "feast", "nibble", "munch", "gobble", "eat", "smile", "laugh",
         "giggle", "talk", "listen", "remember", "tell", "sing", "play", "help",
         "clean", "rest", "nap", "snuggle", "cherish", "appreciate", "celebrate", "harvest",
-        "pick", "collect", "glow", "warm", "toast", "count", "notice", "treasure"
+        "pick", "collect", "glow", "warm", "chat", "count", "notice", "treasure"
     ]
 
     static let gratefuladjectives = [
         "grateful", "thankful", "glad", "happy", "joyful", "cheerful", "merry", "kind",
         "generous", "warm", "cozy", "snug", "toasty", "homey", "homemade", "golden",
         "amber", "orange", "brown", "crisp", "flaky", "buttery", "creamy", "sweet",
-        "savory", "spicy", "warm-hearted", "delicious", "tasty", "yummy", "plentiful", "bountiful",
-        "abundant", "full", "hearty", "hungry", "sleepy", "stuffed", "loving", "caring",
-        "friendly", "welcoming", "gentle", "humble", "thoughtful", "peaceful", "bright", "glowing",
-        "rustic", "wholesome", "precious", "fond", "cherished", "lucky"
+        "savory", "spicy", "spiced", "warm-hearted", "delicious", "tasty", "yummy", "plentiful",
+        "bountiful", "abundant", "full", "hearty", "hungry", "sleepy", "stuffed", "cheery",
+        "loving", "caring", "friendly", "welcoming", "gentle", "humble", "thoughtful", "peaceful",
+        "bright", "glowing", "rustic", "wholesome", "precious", "fond", "cherished", "lucky"
     ]
 
     static let gratefuladverbs = [
         "gratefully", "thankfully", "gladly", "happily", "joyfully", "cheerfully", "merrily", "kindly",
         "generously", "warmly", "cozily", "snugly", "lovingly", "fondly", "sweetly", "gently",
         "softly", "quietly", "peacefully", "slowly", "lazily", "sleepily", "heartily", "hungrily",
-        "eagerly", "together", "proudly", "humbly", "thoughtfully", "patiently", "carefully", "deliciously",
+        "eagerly", "graciously", "proudly", "humbly", "thoughtfully", "patiently", "carefully", "deliciously",
         "plentifully", "abundantly", "brightly", "tenderly"
     ]
 
