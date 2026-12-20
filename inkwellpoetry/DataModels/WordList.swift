@@ -465,6 +465,16 @@ struct WordList {
         "until"
     ]
 
+    /// The 5 common words for a daily puzzle. Always includes "I" and "is",
+    /// since most sentences need them, plus 3 other random common words (no repeats).
+    /// Pass the day's seeded generator so every player gets the same words.
+    static func dailyCommons<G: RandomNumberGenerator>(using generator: inout G) -> [String] {
+        let alwaysIncluded = ["I", "is"]
+        let others = common.filter { !alwaysIncluded.contains($0) }
+        let randomOthers = Array(others.shuffled(using: &generator).prefix(3))
+        return (alwaysIncluded + randomOthers).shuffled(using: &generator)
+    }
+
     static func getRandomWords() -> [(String, String)] {
         let randomCommons = Array(common.shuffled().prefix(2)).map { ($0, "common") }
         let randomNouns = Array(nouns.shuffled().prefix(2)).map { ($0, "noun") }
