@@ -11,12 +11,16 @@ import UIKit
 import TelemetryDeck
 import MijickPopupView
 import Lottie
+import StoreKit
 
 struct GameViewNoDrawing2: View {
     @Bindable var entry: InkwellEntryModel
     @Environment(\.modelContext) private var modelContext
     @Environment(\.colorScheme) private var colorScheme
     @Environment(\.dismiss) var dismiss
+    @Environment(\.requestReview) private var requestReview
+    @AppStorage("completedPuzzleCount") private var completedPuzzleCount = 0
+    @AppStorage("lastReviewRequestVersion") private var lastReviewRequestVersion = ""
     @Query private var customPuzzleSettings: [CustomPuzzleSettingsModel]
     @State private var selectedPuzzleType: String
     @State private var showAlert: Bool = false
@@ -80,22 +84,10 @@ struct GameViewNoDrawing2: View {
                                     .frame(width:96, height: 120)
                                     .foregroundStyle(.allwhite)
                                 VStack {
-                                    PuzzleTypeButton(title: "Classic 🎲", type: "classic 🎲", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "classic 🎲") })
-                                    
-                                    if selectedPuzzleType == "spooky 👻" {
-                                        PuzzleTypeButton(title: "Spooky 👻", type: "spooky 👻", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "spooky 👻") })
+                                    // Classic, the seasonal style and Swifty (see PuzzleTheme.buttons)
+                                    ForEach(PuzzleTheme.buttons(keeping: entry.puzzleType), id: \.id) { theme in
+                                        PuzzleTypeButton(title: theme.title, type: theme.id, selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: theme.id) })
                                     }
-                                    
-                                    if selectedPuzzleType == "merry ☃️" {
-                                        PuzzleTypeButton(title: "Merry ☃️", type: "merry ☃️", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "merry ☃️") })
-                                    }
-
-                                    //the way to update puzzle types for new entries that should not show the old ones
-                                    if selectedPuzzleType != "spooky 👻" && selectedPuzzleType != "merry ☃️" {
-                                        PuzzleTypeButton(title: "Nature 🌳", type: "nature 🌳", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "nature 🌳") })
-                                    }
-
-                                    PuzzleTypeButton(title: "Swifty 😻", type: "swifty 😻", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "swifty 😻") })
                                 }
                             }
                         }
@@ -315,52 +307,7 @@ struct GameViewNoDrawing2: View {
         let seed = dateString.utf8.reduce(0) { ($0 << 8) | Int($1) }
         var generator = SeededRandomNumberGenerator(seed: seed)
         
-        // Get the puzzle type from the current date or logic
-        var wordList: [Word] = []
-        
-        // Conditional logic based on puzzleType
-        switch puzzleType {
-        case "spooky 👻":
-            wordList += WordList.dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.spookynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.spookyverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.spookyadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.spookyadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "swifty 😻":
-            wordList += WordList.dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.swiftynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.swiftyverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.swiftyadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.swiftyadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "merry ☃️":
-            wordList += WordList.dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.merrynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.merryverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.merryadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.merryadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "nature 🌳":
-            wordList += WordList.dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.naturenouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.natureverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.natureadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.natureadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        default:
-            wordList += WordList.dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.nouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.verbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.adjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.adverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        }
+        let wordList = WordList.dailyWords(for: PuzzleTheme.theme(for: puzzleType), using: &generator)
         
         // Generate tile locations in a cluster at the center of the screen
         let tilesPerRow = 3
@@ -416,6 +363,22 @@ struct GameViewNoDrawing2: View {
         }
         
         TelemetryDeck.signal("GameView.completed")
+        
+        askForReviewIfNeeded()
+    }
+    
+    // Ask for an App Store rating after the 3rd finished Inkwell, at most once per app version
+    private func askForReviewIfNeeded() {
+        completedPuzzleCount += 1
+        let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
+        guard completedPuzzleCount >= 3, lastReviewRequestVersion != appVersion else { return }
+        lastReviewRequestVersion = appVersion
+        
+        // Wait until the popper animation is gone
+        DispatchQueue.main.asyncAfter(deadline: .now() + 2.5) {
+            requestReview()
+            TelemetryDeck.signal("ReviewPrompt.requested")
+        }
     }
 }
 

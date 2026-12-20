@@ -1,119 +1,49 @@
-# Seasonal Puzzle Switch Guide
+# Seasonal Puzzle Guide
 
-This document describes how to swap puzzle availability for seasonal updates (Spooky, Merry, and Nature).
+Since 1.0.9, seasonal Inkwell styles switch on their own by date. No code edits or seasonal releases needed.
 
-## Overview
+## Where it lives
 
-The app shows different puzzle type buttons based on conditional logic in `GameViewNoDrawing2.swift` (lines 89-96). By swapping which puzzle is "always available" vs "only shown if already selected", we can make seasonal puzzles the default for new users while preserving existing users' selections.
+`inkwellpoetry/DataModels/WordList.swift`, at the bottom:
 
-## File Location
+- `PuzzleTheme`: one entry per style (id, button title, word lists, season dates)
+- `PuzzleTheme.all`: every style, in button order
+- `WordList.dailyWords(for:using:)`: builds the day's 19 tiles for any style
 
-`inkwellpoetry/GameViewNoDrawing2.swift` - lines 89-96
+## Calendar
 
----
+| Style | Dates |
+|---|---|
+| Classic 🎲 | all year |
+| Winter ❄️ | Jan 1 – Feb 7 |
+| Love 💌 | Feb 8 – Feb 29 |
+| Nature 🌳 | Mar 1 – May 31 |
+| Summer ☀️ | Jun 1 – Aug 31 |
+| Autumn 🍂 | Sep 1 – Sep 30 |
+| Spooky 👻 | Oct 1 – Oct 31 |
+| Grateful 🥧 | Nov 1 – Nov 30 |
+| Merry ☃️ | Dec 1 – Dec 31 |
+| Swifty 😻 | all year |
 
-## Spooky Season (October)
+Seasons must not overlap. A season can wrap past New Year (e.g. Dec 15 – Jan 6).
 
-Use this configuration for Halloween/fall season (approximately October).
+## How it behaves
 
-**Behavior:**
-- New users see: Classic, **Spooky**, Swifty
-- Existing Nature/Merry users still see their button
-- Once they switch away, they see Spooky instead
+- The style box shows 3 buttons: Classic, the current seasonal style, Swifty.
+- If the Inkwell being viewed has an out-of-season style (e.g. an old October entry), that style takes the seasonal slot, so the box never needs a 4th button.
+- A new day's Inkwell uses the player's saved style if it's in season; otherwise it goes back to Classic.
 
-```swift
-if selectedPuzzleType == "nature 🌳" {
-    PuzzleTypeButton(title: "Nature 🌳", type: "nature 🌳", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "nature 🌳") })
-}
+## Changing dates
 
-if selectedPuzzleType == "merry ☃️" {
-    PuzzleTypeButton(title: "Merry ☃️", type: "merry ☃️", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "merry ☃️") })
-}
+Edit the `SeasonDates(...)` of that style in `PuzzleTheme`.
 
-//the way to update puzzle types for new entries that should not show the old ones
-if selectedPuzzleType != "nature 🌳" && selectedPuzzleType != "merry ☃️" {
-    PuzzleTypeButton(title: "Spooky 👻", type: "spooky 👻", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "spooky 👻") })
-}
-```
+## Adding a style
 
----
+1. Add its 4 word lists to `WordList` (nouns, verbs, adjectives, adverbs). Keep every word kid-friendly.
+2. Add a `static let` theme in `PuzzleTheme` with an id like `"name 🙂"` (lowercase name, a space, one emoji). Never change an existing id: saved Inkwells use it.
+3. Add it to `PuzzleTheme.all`.
+4. Update the "different Inkwell styles" answer in `SettingsMenu.swift`.
 
-## Holiday Season (Late November - Early January)
+## Testing a season
 
-Use this configuration for the winter holiday season (approximately late November through early January).
-
-**Behavior:**
-- New users see: Classic, **Merry**, Swifty
-- Existing Nature/Spooky users still see their button
-- Once they switch away, they see Merry instead
-
-```swift
-if selectedPuzzleType == "nature 🌳" {
-    PuzzleTypeButton(title: "Nature 🌳", type: "nature 🌳", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "nature 🌳") })
-}
-
-if selectedPuzzleType == "spooky 👻" {
-    PuzzleTypeButton(title: "Spooky 👻", type: "spooky 👻", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "spooky 👻") })
-}
-
-//the way to update puzzle types for new entries that should not show the old ones
-if selectedPuzzleType != "nature 🌳" && selectedPuzzleType != "spooky 👻" {
-    PuzzleTypeButton(title: "Merry ☃️", type: "merry ☃️", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "merry ☃️") })
-}
-```
-
----
-
-## Rest of Year (January - Late September)
-
-Use this configuration for the rest of the year.
-
-**Behavior:**
-- New users see: Classic, **Nature**, Swifty
-- Existing Merry/Spooky users still see their button
-- Once they switch away, they see Nature instead
-
-```swift
-if selectedPuzzleType == "merry ☃️" {
-    PuzzleTypeButton(title: "Merry ☃️", type: "merry ☃️", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "merry ☃️") })
-}
-
-if selectedPuzzleType == "spooky 👻" {
-    PuzzleTypeButton(title: "Spooky 👻", type: "spooky 👻", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "spooky 👻") })
-}
-
-//the way to update puzzle types for new entries that should not show the old ones
-if selectedPuzzleType != "merry ☃️" && selectedPuzzleType != "spooky 👻" {
-    PuzzleTypeButton(title: "Nature 🌳", type: "nature 🌳", selectedType: $selectedPuzzleType, action: { updatePuzzleType(newType: "nature 🌳") })
-}
-```
-
----
-
-## How It Works
-
-The conditional logic follows this pattern:
-
-1. **Exact match condition** (`selectedPuzzleType == "puzzle"`) - Shows the button ONLY if user already has this puzzle selected. This preserves existing users' access.
-
-2. **Exclusion condition** (`selectedPuzzleType != "other1" && selectedPuzzleType != "other2"`) - Shows the button for everyone EXCEPT those on the other seasonal puzzles. This is the "default available" puzzle.
-
-By swapping which puzzle uses which condition, we control which is the seasonal default.
-
----
-
-## Annual Cycle
-
-| Season | Dates | Default Puzzle |
-|--------|-------|----------------|
-| Spooky | October | Spooky 👻 |
-| Holiday | Late Nov - Early Jan | Merry ☃️ |
-| Rest of Year | Jan - Late Sept | Nature 🌳 |
-
----
-
-## Backwards Compatibility
-
-- **User data is preserved** - No changes to data models or stored puzzle types
-- **Archive entries unaffected** - Historical puzzles retain their original type
-- **Graceful transition** - Existing users keep their current selection until they choose to change
+Change the device date (Settings > General > Date & Time, turn off Set Automatically), then open the app. This saves an Inkwell for that date (and syncs it to iCloud), so use a test device or delete it afterwards.

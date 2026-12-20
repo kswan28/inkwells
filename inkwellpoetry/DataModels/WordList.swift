@@ -26,33 +26,29 @@ struct WordList {
     
     static let nouns = [
         "tree", "leaf", "star", "rose", "thing", "mushroom", "toadstool", "willow",
-        "canopy", "witch", "goddess", "mother", "stillness", "mistress", "stream",
+        "canopy", "witch", "goddess", "mother", "stillness", "stream",
         "meadow", "deer", "pond", "gate", "crystal", "river", "cave", "mystery",
         "cliff", "forest", "woods", "chains", "bat", "owl", "butterfly", "moth",
         "serpent", "mermaid", "frog", "toad", "creature", "wolf", "cat", "bird",
-        "fog", "wing", "insect", "critter", "poison", "rainwater", "storm", "weapon",
-        "hunger", "acid", "wood", "star", "passion", "moon", "garden", "vine", "iris",
+        "fog", "wing", "insect", "critter", "rainwater", "storm", "hunger", "wood", "star", "passion", "moon", "garden", "vine", "iris",
         "azalea", "pine", "petal", "dawn", "vision", "sky", "throat", "cloud", "bough",
         "lilac", "silver", "cream", "strength", "desert", "light", "shadow", "dew",
         "myth", "sea-foam", "honey", "nectar", "face", "gloam", "body", "weakness",
-        "pollen", "snow", "savage", "sand", "mist", "tea", "bark", "rebirth", "death",
-        "eternity", "mercy", "mouth", "blood", "sword", "spirit", "burial", "destruction",
-        "elixir", "teeth", "scent", "morning", "evening", "night", "tide", "seawater",
+        "pollen", "snow", "sand", "mist", "tea", "bark", "rebirth", "eternity", "mercy", "mouth", "spirit", "elixir", "teeth", "scent", "morning", "evening", "night", "tide", "seawater",
         "coffee", "neck", "glass", "pearl", "monster", "flower", "earth", "woman",
         "shield", "pattern", "hole", "dessert", "salt", "hope", "temple", "space",
-        "serendipity", "bubble", "twilight", "growth", "hand", "war", "limit", "outside",
-        "violence", "dawn", "sorrow", "stem", "cowardice", "sandbar", "dusk", "blood",
-        "eyes", "life", "mind", "blossom", "labor", "voice", "honeydew", "unknown",
+        "serendipity", "bubble", "twilight", "growth", "hand", "limit", "outside",
+        "dawn", "sorrow", "stem", "cowardice", "sandbar", "dusk", "eyes", "life", "mind", "blossom", "labor", "voice", "honeydew", "unknown",
         "sunbeam", "home", "moment", "warrior", "day", "gum", "midday", "catharsis",
         "tongue", "haze", "birth", "afternoon", "pain", "wilderness", "lagoon",
         "planet", "arch"
     ]
     
     static let swiftynouns = [
-        "lavender", "incense", "rosé", "maroon", "ruby", "wine", "legacy", "hero", "rose", "starlight",
-        "moonstone", "karma", "vigilante", "champagne", "poets", "muse", "aurora", "Windermere", "Wicklow", "neon",
+        "lavender", "incense", "maroon", "ruby", "legacy", "hero", "rose", "starlight",
+        "moonstone", "karma", "poets", "muse", "aurora", "Windermere", "Wicklow", "neon",
         "streetlight", "sapphire", "cat", "cheeks", "skies", "whisper", "storyline", "pen", "signature", "mirror", "soul",
-        "memories", "bloodstain", "collarbone", "cruelty", "ghost", "crown", "machine", "lightning", "trophies", "fireside",
+        "memories", "collarbone", "ghost", "crown", "machine", "lightning", "trophies", "fireside",
         "eyelids", "graveyard", "secrets", "predictions", "islands", "fables", "stardust", "promises", "headlines", "storyline",
         "afternoon", "phantom", "currents", "spotlight", "cheerleaders", "fireworks", "daisies", "champion", "battle", "mistake",
         "dreams", "storyline", "vows", "stars", "ashes", "petals", "stones", "tattoo", "windows", "thunder", "symphony", "wilderness",
@@ -140,25 +136,24 @@ struct WordList {
         "glitter", "nestle", "flicker", "glow", "soul", "form", "cloak", "walk",
         "fade", "sparkle", "choice", "cling", "shape", "dig", "hover", "remind",
         "pulse", "break", "crawl", "incense", "smile", "hold", "create", "drift",
-        "crack", "stay", "drip", "flash", "sweep", "know", "writhe", "bloom", "brim",
+        "crack", "stay", "drip", "flash", "sweep", "know", "bloom", "brim",
         "awake", "asleep", "grow", "bask", "fold", "split", "splinter", "ignite",
         "illuminate", "intensify", "gravitate", "clutch", "cower", "lie", "swallow",
         "soar", "shrivel", "shimmer", "crunch", "float", "breathe", "weave", "make",
         "crush", "bounce", "veil", "soak", "shrink", "warp", "reflect", "reach",
-        "tremble", "whisper", "haunt", "bend", "pulsate", "push", "obliterate",
-        "smooth", "roam", "love", "dive", "crash", "settle", "stretch", "blink",
+        "tremble", "whisper", "haunt", "bend", "pulsate", "push", "smooth", "roam", "love", "dive", "crash", "settle", "stretch", "blink",
         "awaken", "rush", "curl", "pull", "edge", "glide", "embrace", "lurch",
         "electrify", "roar", "squeeze", "grasp", "fragment", "catapult", "surrender",
         "march", "howl", "decay", "growl", "groan", "smell", "look", "forgive",
-        "scream", "lungs", "weep", "devastate", "shatter", "watch", "dance", "touch",
+        "scream", "lungs", "weep", "shatter", "watch", "dance", "touch",
         "show", "believe", "tell", "ask"
     ]
     
     static let swiftyverbs = [
-        "whisper", "haunt", "paint", "ignite", "carve", "bleed", "linger", "glow", "vibe", "sparkle",
-        "echo", "grin", "crash", "bend", "roar", "drown", "shatter", "chase", "pierce", "shine",
+        "whisper", "haunt", "paint", "ignite", "carve", "linger", "glow", "vibe", "sparkle",
+        "echo", "grin", "crash", "bend", "roar", "shatter", "chase", "pierce", "shine",
         "embrace", "crumble", "scream", "vanish", "explode", "collapse", "pulse", "collapse", "freeze", "collide",
-        "caress", "drift", "hiss", "gather", "tear", "curse", "sway", "howl", "sigh", "murmur",
+        "drift", "hiss", "gather", "tear", "sway", "howl", "sigh", "murmur",
         "weave", "fall", "blaze", "weave", "rush", "etch", "glimmer", "swoon", "erupt", "ripple",
         "reverberate", "swirl", "echo", "sink", "sweep", "twist", "devour", "tangle", "glow", "rush",
         "burn", "whirl", "weep", "tremble", "flicker", "shimmer", "trace", "burst", "sprint", "crawl",
@@ -172,10 +167,10 @@ struct WordList {
         "swoop", "flap", "crawl", "slither", "slink", "scurry", "dash", "vanish",
         "appear", "transform", "morph", "change", "disguise", "mask", "conceal",
         "reveal", "uncover", "discover", "enchant", "bewitch", "cast", "conjure",
-        "summon", "banish", "exorcise", "hunt", "chase", "pursue", "escape", "flee",
+        "summon", "banish", "hunt", "chase", "pursue", "escape", "flee",
         "run", "hurry", "rush", "tiptoe", "creep", "sneak", "skulk", "prowl",
-        "stalk", "loom", "tower", "shadow", "darken", "dim", "glow", "shine",
-        "flicker", "flash", "blink", "wink", "stare", "glare", "leer"
+        "loom", "tower", "shadow", "darken", "dim", "glow", "shine",
+        "flicker", "flash", "blink", "wink", "stare", "glare"
       ]
     
     static let merryverbs = [
@@ -215,10 +210,9 @@ struct WordList {
             "fly", "forage", "freeze", "gallop", "germinate", "glide", "gnaw", "graze",
             "grow", "growl", "hatch", "hibernate", "hide", "hop", "hover", "howl",
             "hunt", "husk", "infest", "inhabit", "jump", "land", "lay", "leap", "live",
-            "mate", "meander", "migrate", "molt", "moo", "moult", "move", "multiply",
+            "meander", "migrate", "molt", "moo", "moult", "move", "multiply",
             "nest", "nibble", "nourish", "nurture", "paddle", "perch", "photosynthesis",
-            "plant", "plow", "plunge", "pollinate", "pounce", "pour", "prance", "prey",
-            "propagate", "prowl", "pull", "push", "rain", "reach", "regenerate", "rest",
+            "plant", "plow", "plunge", "pollinate", "pounce", "pour", "prance", "propagate", "prowl", "pull", "push", "rain", "reach", "regenerate", "rest",
             "rise", "roam", "roar", "root", "rot", "run", "rustle", "scatter", "scavenge",
             "screech", "seed", "sense", "shed", "shine", "shiver", "shoot", "shrink",
             "sing", "sink", "slither", "slow", "soar", "spawn", "splash", "spread",
@@ -231,24 +225,23 @@ struct WordList {
             "coil", "cool", "court", "cover", "cuddle", "curl", "dance", "dart", "dash",
             "dive", "drag", "drift", "drip", "drum", "duck", "dwell", "eat", "echo",
             "edge", "emerge", "erupt", "escape", "evolve", "expand", "explore", "fade",
-            "fall", "feed", "fight", "filter", "find", "fish", "flap", "flash", "flee",
+            "fall", "feed", "filter", "find", "fish", "flap", "flash", "flee",
             "float", "flood", "flow", "fly", "follow", "forage", "form", "freeze",
             "frolic", "gallop", "gather", "glow", "gnaw", "graze", "grow", "guard",
             "guide", "gulp", "hang", "harvest", "hatch", "heal", "hear", "hide", "hiss",
             "hit", "hoot", "hop", "hover", "howl", "huddle", "hunt", "hurry", "incubate",
             "jump", "land", "lap", "lay", "leap", "lick", "lift", "light", "live",
-            "lodge", "loom", "lope", "lurk", "march", "mark", "mate", "melt", "migrate",
+            "lodge", "loom", "lope", "lurk", "march", "mark", "melt", "migrate",
             "mingle", "molt", "move", "munch", "nest", "nip", "nuzzle", "open", "pace",
             "paddle", "pass", "pause", "peck", "perch", "play", "plow", "pluck", "poke",
-            "pollinate", "pounce", "pour", "prance", "prowl", "prune", "pull", "punch",
-            "push", "quack", "race", "rain", "raise", "rest", "return", "rise", "roam",
+            "pollinate", "pounce", "pour", "prance", "prowl", "prune", "pull", "push", "quack", "race", "rain", "raise", "rest", "return", "rise", "roam",
             "roar", "roll", "root", "roost", "rub", "run", "rush", "scatter", "scent",
             "scratch", "scurry", "seek", "shake", "shed", "shine", "shiver", "shoot",
             "shrink", "shuffle", "sing", "sink", "sit", "sleep", "slide", "slip",
             "slither", "snap", "sniff", "soar", "splash", "spray", "spread", "spring",
-            "sprout", "squawk", "squeak", "squirm", "stalk", "stamp", "stand", "stay",
+            "sprout", "squawk", "squeak", "squirm", "stamp", "stand", "stay",
             "stretch", "strike", "swim", "swing", "swoop", "take", "thrive", "throw",
-            "thrust", "thunder", "toss", "track", "trail", "trap", "travel", "tread",
+            "thunder", "toss", "track", "trail", "trap", "travel", "tread",
             "tremble", "trot", "tumble", "turn", "twine", "twist", "wade", "walk",
             "wander", "warm", "wash", "watch", "water", "wave", "weave", "whistle",
             "wiggle", "wind", "wipe", "work", "wrap", "wrinkle", "yawn", "yield"
@@ -257,32 +250,31 @@ struct WordList {
     static let adjectives = [
         "cool", "pale", "sharp", "sacred", "beautiful", "dark", "infinite", "unhurried",
         "flat", "strange", "outer", "fair", "fresh", "quiet", "dear", "empty", "magical",
-        "pretty", "deep", "dying", "first", "uninterrupted", "round", "crimson", "young",
+        "pretty", "deep", "first", "uninterrupted", "round", "crimson", "young",
         "other", "alive", "patient", "starless", "cheap", "feral", "brittle", "tight",
         "half-lit", "cascading", "full", "bright", "fringed", "forbidden", "tangled",
         "sunless", "twisted", "unsteady", "mystical", "silken", "soft", "still", "sweet",
         "warm", "short", "open", "unsettled", "sleepy", "powerful", "perfumed", "wet",
         "burnt", "long", "snowy", "thick", "stagnant", "purple", "black", "green",
         "pink", "yellow", "blue", "red", "orange", "violet", "loose", "broken", "milky",
-        "unyielding", "bleak", "bewitched", "bruised", "cloudy", "cruel", "deadly",
-        "dry", "electric", "fearless", "frozen", "funny", "glistening", "glossy",
+        "unyielding", "bleak", "bewitched", "bruised", "cloudy", "dry", "electric", "fearless", "frozen", "funny", "glistening", "glossy",
         "growing", "hasty", "hollow", "hoarse", "hot", "hungry", "idle", "knowing",
         "leafy", "lost", "low", "melodic", "mild", "misty", "modest", "muddy",
         "mysterious", "necessary", "new", "normal", "obvious", "old", "open", "plump",
         "proud", "pure", "raw", "rich", "ripe", "sandy", "scarce", "shimmering",
         "slight", "small", "steel", "tender", "thorny", "tired", "twin", "useful",
-        "vacant", "vivid", "warlike", "weak", "weird", "wild", "wooden"
+        "vacant", "vivid", "weak", "weird", "wild", "wooden"
     ]
     
     static let swiftyadjectives = [
         "lavender", "maroon", "scarlet", "golden", "crimson", "shattered", "faded", "vivid", "hazy", "burning",
-        "frantic", "twisted", "scarred", "shattered", "bruised", "timeless", "mystical", "boundless", "radiant", "frozen",
-        "electric", "sacred", "reckless", "fleeting", "invisible", "untamed", "sultry", "haunting", "wild", "mysterious",
+        "frantic", "twisted", "shattered", "bruised", "timeless", "mystical", "boundless", "radiant", "frozen",
+        "electric", "sacred", "reckless", "fleeting", "invisible", "untamed", "haunting", "wild", "mysterious",
         "silent", "eternal", "fierce", "tangled", "flawless", "glistening", "blinding", "broken", "soaring", "weightless",
         "ephemeral", "brave", "tragic", "sweeping", "restless", "silken", "glowing", "bitter", "unforgiven", "fleeting",
-        "velvet", "hopeless", "reckless", "battered", "thunderous", "delicate", "ashen", "twinkling", "cold", "enchanted",
+        "velvet", "hopeless", "reckless", "thunderous", "delicate", "ashen", "twinkling", "cold", "enchanted",
         "breathless", "untouched", "silent", "vibrant", "distant", "graceful", "shadowed", "infinite", "exhausting", "faded",
-        "battered", "invisible", "intangible", "noble", "poetic"
+        "invisible", "intangible", "noble", "poetic"
       ]
     
     static let spookyadjectives = [
@@ -346,23 +338,23 @@ struct WordList {
          "long", "loud", "low", "lush", "mammoth", "marine", "marshy", "massive",
          "mighty", "mild", "moist", "molten", "mossy", "mountain", "muddy",
          "natural", "native", "nearby", "nested", "new", "nocturnal", "northern",
-         "numerous", "nutrient", "old", "open", "organic", "oriental", "outdoor",
+         "numerous", "nutrient", "old", "open", "organic", "outdoor",
          "oval", "pacific", "parched", "passive", "pastoral", "patient", "peaceful",
          "perennial", "physical", "planetary", "planted", "plump", "polar", "powerful",
          "precious", "predatory", "preserved", "prickly", "prime", "pristine",
          "protective", "pure", "quick", "quiet", "racing", "rainy", "rapid",
          "rare", "raw", "red", "refreshing", "remote", "restless", "rich", "ripe",
          "rising", "robust", "rocky", "rolling", "rough", "round", "rural", "rustic",
-         "salty", "sandy", "savage", "scaly", "scattered", "scented", "seasonal",
+         "salty", "sandy", "scaly", "scattered", "scented", "seasonal",
          "shallow", "sharp", "sheltered", "shifting", "shiny", "short", "shrubby",
          "silent", "silky", "silver", "simple", "slender", "slimy", "slippery",
          "slow", "small", "smooth", "snowy", "soft", "solar", "solid", "solitary",
          "southern", "spacious", "sparse", "spatial", "speedy", "spicy", "spiky",
-         "spinning", "spotted", "spring", "sprouting", "stalking", "steady",
+         "spinning", "spotted", "spring", "sprouting", "steady",
          "steep", "still", "stormy", "straight", "strange", "streaming", "strong",
          "stunted", "summer", "sunny", "swift", "tall", "tangled", "terrestrial",
          "thick", "thin", "thorny", "thrifty", "thundering", "tidal", "timeless",
-         "tiny", "torpid", "towering", "toxic", "tranquil", "transparent",
+         "tiny", "torpid", "towering", "tranquil", "transparent",
          "tropical", "turbulent", "twilight", "twisting", "underground", "untamed",
          "vast", "verdant", "vernal", "vertical", "warm", "watery", "weak",
          "western", "wet", "wide", "wild", "windy", "winged", "wintry", "woody",
@@ -377,7 +369,7 @@ struct WordList {
         "nonetheless", "clearly", "easily", "fiercely", "foolishly", "heavily",
         "wisely", "wearily", "unwillingly", "ultimately", "suddenly", "shakily",
         "seemingly", "rarely", "obediently", "naturally", "increasingly",
-        "noiselessly", "deafeningly", "weakly", "cruelly"
+        "noiselessly", "deafeningly", "weakly"
     ]
     
     static let swiftyadverbs = [
@@ -458,6 +450,221 @@ struct WordList {
          "livingly"
     ]
     
+    // MARK: Seasonal styles (1.0.9). Keep every word kid-friendly.
+
+    static let winternouns = [
+        "snow", "snowflake", "snowfall", "snowdrift", "snowman", "snowball", "snow angel", "snowshoe",
+        "icicle", "frost", "ice", "igloo", "glacier", "blizzard", "flurry", "sled",
+        "toboggan", "skates", "mitten", "scarf", "earmuffs", "boots", "parka", "beanie",
+        "sweater", "quilt", "blanket", "slippers", "pajamas", "fireplace", "chimney", "cabin",
+        "window", "windowpane", "lantern", "candle", "kettle", "cocoa", "marshmallow", "tea",
+        "soup", "oatmeal", "cinnamon", "pancake", "penguin", "polar bear", "owl", "fox",
+        "rabbit", "cardinal", "chickadee", "deer", "moose", "pinecone", "evergreen", "pond",
+        "footprint", "path", "hill", "mountain", "moonlight", "starlight", "aurora", "morning",
+        "sunrise", "calendar", "January", "new year", "fresh start", "clean slate", "notebook", "page",
+        "chapter", "goal", "wish", "dream", "confetti", "clock", "puzzle", "book",
+        "story", "hush", "breath", "cloud", "sky"
+    ]
+
+    static let winterverbs = [
+        "snow", "freeze", "melt", "drift", "swirl", "tumble", "sparkle", "glisten",
+        "twinkle", "shimmer", "glow", "shiver", "bundle", "snuggle", "cuddle", "warm",
+        "sip", "stir", "bake", "knit", "sled", "skate", "glide", "slide",
+        "ski", "build", "roll", "stomp", "crunch", "hush", "whisper", "dream",
+        "wish", "hope", "begin", "start", "plan", "grow", "try", "reach",
+        "climb", "wander", "explore", "nap", "rest", "read", "write", "listen",
+        "breathe", "wake", "hibernate", "gather", "share", "count", "hum"
+    ]
+
+    static let winteradjectives = [
+        "snowy", "frosty", "icy", "wintry", "chilly", "crisp", "brisk", "cold",
+        "cool", "frozen", "powdery", "fluffy", "soft", "white", "silver", "silvery",
+        "pale", "sparkling", "glittery", "twinkly", "shimmering", "bright", "clear", "quiet",
+        "still", "silent", "peaceful", "cozy", "snug", "warm", "toasty", "woolly",
+        "fuzzy", "sleepy", "dreamy", "gentle", "calm", "fresh", "new", "clean",
+        "hopeful", "brave", "bold", "ready", "eager", "patient", "steady", "cheerful",
+        "glowing", "golden", "starry", "rosy", "blue", "hushed", "tiny"
+    ]
+
+    static let winteradverbs = [
+        "softly", "gently", "quietly", "silently", "slowly", "calmly", "peacefully", "sleepily",
+        "dreamily", "cozily", "snugly", "warmly", "brightly", "crisply", "briskly", "lightly",
+        "gracefully", "freshly", "newly", "hopefully", "bravely", "boldly", "eagerly", "steadily",
+        "patiently", "cheerfully", "happily", "joyfully", "playfully", "merrily", "lazily", "carefully",
+        "kindly", "wisely", "tenderly", "frostily"
+    ]
+
+    static let lovenouns = [
+        "heart", "valentine", "card", "note", "letter", "envelope", "stamp", "mailbox",
+        "sticker", "glitter", "ribbon", "bow", "lace", "doily", "crayon", "marker",
+        "paper", "scissors", "glue", "rose", "tulip", "daisy", "bouquet", "petal",
+        "garden", "cupcake", "cookie", "candy", "chocolate", "lollipop", "frosting", "sprinkles",
+        "cherry pie", "strawberry", "raspberry", "jam", "honey", "cocoa", "hug", "smile",
+        "giggle", "friend", "buddy", "pal", "best friend", "pen pal", "classmate", "family",
+        "sister", "brother", "grandma", "grandpa", "mom", "dad", "neighbor", "puppy",
+        "kitten", "teddy bear", "bunny", "lovebird", "dove", "kindness", "friendship", "sunshine",
+        "rainbow", "balloon", "picnic", "party", "gift", "surprise", "treasure", "locket",
+        "bracelet", "charm", "song", "poem", "wish", "promise", "secret", "compliment",
+        "high five", "cuddle", "pink", "red", "February"
+    ]
+
+    static let loveverbs = [
+        "love", "like", "adore", "cherish", "treasure", "hug", "cuddle", "snuggle",
+        "smile", "giggle", "laugh", "share", "give", "send", "mail", "write",
+        "sign", "fold", "cut", "glue", "decorate", "draw", "color", "sprinkle",
+        "bake", "frost", "wrap", "gift", "surprise", "help", "care", "thank",
+        "cheer", "comfort", "include", "invite", "welcome", "play", "sing", "dance",
+        "twirl", "skip", "wave", "hold", "join", "bloom", "blush", "sparkle",
+        "shine", "glow", "beam", "flutter", "swoon", "wish", "remember", "forgive"
+    ]
+
+    static let loveadjectives = [
+        "lovely", "sweet", "kind", "gentle", "caring", "thoughtful", "friendly", "loyal",
+        "cheerful", "joyful", "happy", "giddy", "bubbly", "bright", "warm", "cozy",
+        "cuddly", "soft", "fuzzy", "tender", "dear", "precious", "special", "darling",
+        "adorable", "cute", "tiny", "little", "pink", "red", "rosy", "scarlet",
+        "crimson", "blushing", "glittery", "sparkly", "shiny", "frilly", "lacy", "heart-shaped",
+        "sugary", "sugared", "frosted", "homemade", "handmade", "secret", "true", "best",
+        "brave", "generous", "helpful", "grateful", "perfect", "merry", "silly", "fluttery"
+    ]
+
+    static let loveadverbs = [
+        "lovingly", "kindly", "sweetly", "gently", "tenderly", "warmly", "softly", "dearly",
+        "fondly", "happily", "cheerfully", "joyfully", "gladly", "brightly", "playfully", "giddily",
+        "shyly", "bravely", "truly", "deeply", "always", "forever", "wholeheartedly", "generously",
+        "thoughtfully", "carefully", "proudly", "gratefully", "sincerely", "honestly", "cozily", "merrily",
+        "secretly", "quietly", "politely", "lightly"
+    ]
+
+    static let summernouns = [
+        "sun", "sunshine", "sunlight", "sunrise", "sunset", "summer", "beach", "sand",
+        "sandcastle", "seashell", "shell", "wave", "ocean", "sea", "tide", "shore",
+        "seagull", "crab", "starfish", "dolphin", "jellyfish", "surfboard", "bucket", "shovel",
+        "towel", "umbrella", "sunscreen", "sunglasses", "sunhat", "flip-flops", "swimsuit", "pool",
+        "sprinkler", "splash", "lake", "river", "dock", "canoe", "sailboat", "raft",
+        "island", "lemonade", "watermelon", "popsicle", "ice cream", "strawberry", "peach", "blueberry",
+        "corn", "barbecue", "picnic", "blanket", "basket", "hammock", "garden", "sunflower",
+        "daisy", "bumblebee", "butterfly", "dragonfly", "firefly", "cricket", "frog", "meadow",
+        "tent", "campfire", "s'more", "marshmallow", "lantern", "flashlight", "trail", "backpack",
+        "map", "compass", "kite", "bicycle", "vacation", "road trip", "postcard", "suitcase",
+        "fireworks", "parade", "breeze", "cloud", "sky", "stars"
+    ]
+
+    static let summerverbs = [
+        "swim", "splash", "dive", "float", "paddle", "surf", "sail", "row",
+        "drift", "wade", "dig", "build", "bury", "collect", "wander", "stroll",
+        "run", "race", "skip", "hop", "jump", "climb", "hike", "camp",
+        "explore", "discover", "roam", "bike", "fly", "soar", "chase", "catch",
+        "glow", "shine", "sparkle", "twinkle", "blaze", "sizzle", "melt", "drip",
+        "sip", "slurp", "lick", "munch", "picnic", "grill", "toast", "nap",
+        "lounge", "relax", "sway", "swing", "giggle", "laugh", "play", "dream",
+        "bloom", "buzz", "chirp"
+    ]
+
+    static let summeradjectives = [
+        "sunny", "bright", "golden", "warm", "hot", "toasty", "sandy", "salty",
+        "breezy", "wavy", "splashy", "wet", "drippy", "cool", "icy", "frosty",
+        "fresh", "juicy", "sticky", "sweet", "tangy", "fizzy", "bubbly", "lazy",
+        "sleepy", "slow", "long", "endless", "wild", "free", "happy", "cheerful",
+        "playful", "carefree", "merry", "bold", "brave", "blue", "turquoise", "green",
+        "leafy", "grassy", "blooming", "buzzing", "glowing", "twinkly", "starry", "dreamy",
+        "sunburnt", "freckled", "barefoot", "summery", "tropical", "shady", "smooth", "shiny"
+    ]
+
+    static let summeradverbs = [
+        "lazily", "slowly", "softly", "gently", "sleepily", "dreamily", "happily", "cheerfully",
+        "joyfully", "merrily", "playfully", "freely", "wildly", "boldly", "bravely", "brightly",
+        "warmly", "sunnily", "breezily", "swiftly", "quickly", "eagerly", "gladly", "giddily",
+        "loudly", "quietly", "calmly", "peacefully", "smoothly", "lightly", "gracefully", "endlessly",
+        "sweetly", "coolly"
+    ]
+
+    static let autumnnouns = [
+        "autumn", "fall", "leaf", "leaves", "acorn", "pinecone", "branch", "twig",
+        "maple", "oak", "birch", "forest", "woods", "trail", "path", "puddle",
+        "rain", "breeze", "wind", "cloud", "fog", "mist", "moon", "harvest moon",
+        "apple", "orchard", "pumpkin", "squash", "gourd", "corn", "hay", "hayride",
+        "haystack", "scarecrow", "barn", "farm", "field", "basket", "pie", "muffin",
+        "cinnamon", "caramel", "cocoa", "soup", "squirrel", "chipmunk", "owl", "goose",
+        "deer", "hedgehog", "fox", "sweater", "scarf", "boots", "flannel", "blanket",
+        "backpack", "lunchbox", "notebook", "pencil", "crayon", "eraser", "ruler", "desk",
+        "teacher", "classroom", "school bus", "library", "book", "chalkboard", "playground", "recess",
+        "bell", "friend", "rake", "pile", "bonfire", "candle", "window", "porch",
+        "September"
+    ]
+
+    static let autumnverbs = [
+        "fall", "drift", "float", "tumble", "twirl", "swirl", "spin", "flutter",
+        "rustle", "crunch", "crackle", "crinkle", "rake", "pile", "jump", "leap",
+        "kick", "stomp", "scatter", "gather", "collect", "pick", "harvest", "bake",
+        "stir", "sip", "munch", "nibble", "carve", "learn", "read", "write",
+        "draw", "study", "count", "spell", "think", "wonder", "ask", "listen",
+        "share", "wave", "walk", "wander", "hike", "explore", "bundle", "snuggle",
+        "cuddle", "change", "turn", "glow", "fade", "rest", "migrate", "hum",
+        "whistle"
+    ]
+
+    static let autumnadjectives = [
+        "crisp", "crunchy", "crinkly", "rustly", "golden", "amber", "orange", "red",
+        "russet", "scarlet", "copper", "bronze", "brown", "ruby", "rusty", "maple",
+        "leafy", "breezy", "windy", "chilly", "cool", "brisk", "misty", "foggy",
+        "rainy", "cloudy", "cozy", "snug", "warm", "woolly", "fuzzy", "plaid",
+        "toasty", "spicy", "sweet", "juicy", "ripe", "fresh", "new", "bright",
+        "curious", "clever", "eager", "ready", "busy", "neat", "sharp", "smart",
+        "quiet", "gentle", "calm", "mellow", "sleepy", "wild", "colorful", "bountiful",
+        "tall"
+    ]
+
+    static let autumnadverbs = [
+        "softly", "gently", "slowly", "quietly", "lightly", "gracefully", "lazily", "sleepily",
+        "dreamily", "cozily", "snugly", "warmly", "brightly", "crisply", "briskly", "eagerly",
+        "curiously", "cleverly", "carefully", "neatly", "busily", "happily", "cheerfully", "joyfully",
+        "playfully", "merrily", "wildly", "swiftly", "boldly", "bravely", "calmly", "peacefully",
+        "thoughtfully", "wisely", "kindly", "proudly"
+    ]
+
+    static let gratefulnouns = [
+        "thanks", "gratitude", "harvest", "pie", "pumpkin", "apple", "pecan", "cranberry",
+        "squash", "gourd", "corn", "potato", "gravy", "bread", "roll", "cornbread",
+        "biscuit", "butter", "honey", "cinnamon", "nutmeg", "maple", "cider", "feast",
+        "table", "tablecloth", "napkin", "plate", "bowl", "platter", "spoon", "candle",
+        "centerpiece", "basket", "cornucopia", "wheat", "field", "farm", "barn", "orchard",
+        "garden", "kitchen", "oven", "recipe", "apron", "dessert", "whipped cream", "leftovers",
+        "family", "grandma", "grandpa", "cousin", "aunt", "uncle", "neighbor", "friend",
+        "guest", "host", "home", "porch", "door", "chair", "fireplace", "blanket",
+        "sweater", "story", "memory", "laughter", "hug", "smile", "heart", "kindness",
+        "welcome", "invitation", "tradition", "parade", "leaf", "acorn", "November", "blessing",
+        "nap", "game"
+    ]
+
+    static let gratefulverbs = [
+        "thank", "share", "give", "gather", "welcome", "invite", "host", "visit",
+        "travel", "hug", "greet", "bake", "cook", "roast", "stir", "mash",
+        "whisk", "knead", "baste", "taste", "savor", "serve", "pass", "set",
+        "carve", "feast", "nibble", "munch", "gobble", "eat", "smile", "laugh",
+        "giggle", "talk", "listen", "remember", "tell", "sing", "play", "help",
+        "clean", "rest", "nap", "snuggle", "cherish", "appreciate", "celebrate", "harvest",
+        "pick", "collect", "glow", "warm", "toast", "count", "notice", "treasure"
+    ]
+
+    static let gratefuladjectives = [
+        "grateful", "thankful", "glad", "happy", "joyful", "cheerful", "merry", "kind",
+        "generous", "warm", "cozy", "snug", "toasty", "homey", "homemade", "golden",
+        "amber", "orange", "brown", "crisp", "flaky", "buttery", "creamy", "sweet",
+        "savory", "spicy", "warm-hearted", "delicious", "tasty", "yummy", "plentiful", "bountiful",
+        "abundant", "full", "hearty", "hungry", "sleepy", "stuffed", "loving", "caring",
+        "friendly", "welcoming", "gentle", "humble", "thoughtful", "peaceful", "bright", "glowing",
+        "rustic", "wholesome", "precious", "fond", "cherished", "lucky"
+    ]
+
+    static let gratefuladverbs = [
+        "gratefully", "thankfully", "gladly", "happily", "joyfully", "cheerfully", "merrily", "kindly",
+        "generously", "warmly", "cozily", "snugly", "lovingly", "fondly", "sweetly", "gently",
+        "softly", "quietly", "peacefully", "slowly", "lazily", "sleepily", "heartily", "hungrily",
+        "eagerly", "together", "proudly", "humbly", "thoughtfully", "patiently", "carefully", "deliciously",
+        "plentifully", "abundantly", "brightly", "tenderly"
+    ]
+
     static let prepositions = [
         "above", "about", "around", "between", "despite", "except", "without", "within",
         "beside", "among", "beneath", "across", "before", "behind", "below", "onto",
@@ -518,3 +725,90 @@ struct WordList {
 //        return UInt64(currentValue)
 //    }
 //}
+
+// MARK: - Puzzle themes
+
+/// The days of the year a seasonal style is offered, inclusive. Can wrap past New Year.
+struct SeasonDates {
+    let startMonth: Int
+    let startDay: Int
+    let endMonth: Int
+    let endDay: Int
+
+    func contains(_ date: Date) -> Bool {
+        let calendar = Calendar.current
+        let today = calendar.component(.month, from: date) * 100 + calendar.component(.day, from: date)
+        let start = startMonth * 100 + startDay
+        let end = endMonth * 100 + endDay
+        return start <= end ? (start...end).contains(today) : (today >= start || today <= end)
+    }
+}
+
+/// One Inkwell style. `id` is what entries and settings save (e.g. "merry ☃️"),
+/// so never change an existing id; the views show its last 1-2 characters as the emoji.
+/// To add a style: add its word lists to WordList, add a theme here, and put it in `all`.
+struct PuzzleTheme {
+    let id: String
+    let title: String
+    let nouns: [String]
+    let verbs: [String]
+    let adjectives: [String]
+    let adverbs: [String]
+    /// nil = offered all year
+    var season: SeasonDates? = nil
+
+    func isInSeason(on date: Date = Date()) -> Bool {
+        season?.contains(date) ?? true
+    }
+
+    static let classic = PuzzleTheme(id: "classic 🎲", title: "Classic 🎲", nouns: WordList.nouns, verbs: WordList.verbs, adjectives: WordList.adjectives, adverbs: WordList.adverbs)
+    static let swifty = PuzzleTheme(id: "swifty 😻", title: "Swifty 😻", nouns: WordList.swiftynouns, verbs: WordList.swiftyverbs, adjectives: WordList.swiftyadjectives, adverbs: WordList.swiftyadverbs)
+
+    // Seasonal styles, in calendar order. Seasons must not overlap.
+    static let winter = PuzzleTheme(id: "winter ❄️", title: "Winter ❄️", nouns: WordList.winternouns, verbs: WordList.winterverbs, adjectives: WordList.winteradjectives, adverbs: WordList.winteradverbs, season: SeasonDates(startMonth: 1, startDay: 1, endMonth: 2, endDay: 7))
+    static let love = PuzzleTheme(id: "love 💌", title: "Love 💌", nouns: WordList.lovenouns, verbs: WordList.loveverbs, adjectives: WordList.loveadjectives, adverbs: WordList.loveadverbs, season: SeasonDates(startMonth: 2, startDay: 8, endMonth: 2, endDay: 29))
+    static let nature = PuzzleTheme(id: "nature 🌳", title: "Nature 🌳", nouns: WordList.naturenouns, verbs: WordList.natureverbs, adjectives: WordList.natureadjectives, adverbs: WordList.natureadverbs, season: SeasonDates(startMonth: 3, startDay: 1, endMonth: 5, endDay: 31))
+    static let summer = PuzzleTheme(id: "summer ☀️", title: "Summer ☀️", nouns: WordList.summernouns, verbs: WordList.summerverbs, adjectives: WordList.summeradjectives, adverbs: WordList.summeradverbs, season: SeasonDates(startMonth: 6, startDay: 1, endMonth: 8, endDay: 31))
+    static let autumn = PuzzleTheme(id: "autumn 🍂", title: "Autumn 🍂", nouns: WordList.autumnnouns, verbs: WordList.autumnverbs, adjectives: WordList.autumnadjectives, adverbs: WordList.autumnadverbs, season: SeasonDates(startMonth: 9, startDay: 1, endMonth: 9, endDay: 30))
+    static let spooky = PuzzleTheme(id: "spooky 👻", title: "Spooky 👻", nouns: WordList.spookynouns, verbs: WordList.spookyverbs, adjectives: WordList.spookyadjectives, adverbs: WordList.spookyadverbs, season: SeasonDates(startMonth: 10, startDay: 1, endMonth: 10, endDay: 31))
+    static let grateful = PuzzleTheme(id: "grateful 🥧", title: "Grateful 🥧", nouns: WordList.gratefulnouns, verbs: WordList.gratefulverbs, adjectives: WordList.gratefuladjectives, adverbs: WordList.gratefuladverbs, season: SeasonDates(startMonth: 11, startDay: 1, endMonth: 11, endDay: 30))
+    static let merry = PuzzleTheme(id: "merry ☃️", title: "Merry ☃️", nouns: WordList.merrynouns, verbs: WordList.merryverbs, adjectives: WordList.merryadjectives, adverbs: WordList.merryadverbs, season: SeasonDates(startMonth: 12, startDay: 1, endMonth: 12, endDay: 31))
+
+    static let all: [PuzzleTheme] = [classic, winter, love, nature, summer, autumn, spooky, grateful, merry, swifty]
+
+    /// The style for a saved id. Unknown ids get the classic words, as before.
+    static func theme(for id: String) -> PuzzleTheme {
+        all.first(where: { $0.id == id }) ?? classic
+    }
+
+    /// The seasonal style for a date.
+    static func seasonal(on date: Date = Date()) -> PuzzleTheme? {
+        all.first(where: { $0.season?.contains(date) == true })
+    }
+
+    /// The 3 style buttons: Classic, the seasonal style, Swifty.
+    /// If the Inkwell being viewed has an out-of-season style, it takes the seasonal slot,
+    /// so the box never needs a 4th button.
+    static func buttons(keeping currentId: String, on date: Date = Date()) -> [PuzzleTheme] {
+        let current = theme(for: currentId)
+        let seasonalSlot = current.isInSeason(on: date) ? seasonal(on: date) : current
+        return [classic] + [seasonalSlot].compactMap { $0 } + [swifty]
+    }
+}
+
+extension WordList {
+    /// The day's 19 word tiles for a style: 5 common, 4 nouns, 2 verbs, 2 adjectives,
+    /// 2 suffixes, 2 adverbs, 2 prepositions. Pass the day's seeded generator so every
+    /// player gets the same words.
+    static func dailyWords<G: RandomNumberGenerator>(for theme: PuzzleTheme, using generator: inout G) -> [Word] {
+        var wordList: [Word] = []
+        wordList += dailyCommons(using: &generator).map { Word(text: $0, type: .common) }
+        wordList += Array(theme.nouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
+        wordList += Array(theme.verbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
+        wordList += Array(theme.adjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
+        wordList += Array(suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
+        wordList += Array(theme.adverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
+        wordList += Array(prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
+        return wordList
+    }
+}
