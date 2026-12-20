@@ -371,7 +371,7 @@ struct GameViewNoDrawing2: View {
     private func askForReviewIfNeeded() {
         completedPuzzleCount += 1
         let appVersion = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? ""
-        guard completedPuzzleCount >= 3, lastReviewRequestVersion != appVersion else { return }
+        guard ReviewPromptRule.shouldAsk(completedPuzzleCount: completedPuzzleCount, lastAskedVersion: lastReviewRequestVersion, currentVersion: appVersion) else { return }
         lastReviewRequestVersion = appVersion
         
         // Wait until the popper animation is gone

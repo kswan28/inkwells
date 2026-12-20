@@ -30,7 +30,7 @@ struct WordList {
         "meadow", "deer", "pond", "gate", "crystal", "river", "cave", "mystery",
         "cliff", "forest", "woods", "chains", "bat", "owl", "butterfly", "moth",
         "serpent", "mermaid", "frog", "toad", "creature", "wolf", "cat", "bird",
-        "fog", "wing", "insect", "critter", "rainwater", "storm", "hunger", "wood", "star", "passion", "moon", "garden", "vine", "iris",
+        "fog", "wing", "insect", "critter", "rainwater", "storm", "hunger", "wood", "passion", "moon", "garden", "vine", "iris",
         "azalea", "pine", "petal", "dawn", "vision", "sky", "throat", "cloud", "bough",
         "lilac", "silver", "cream", "strength", "desert", "light", "shadow", "dew",
         "myth", "sea-foam", "honey", "nectar", "face", "gloam", "body", "weakness",
@@ -38,7 +38,7 @@ struct WordList {
         "coffee", "neck", "glass", "pearl", "monster", "flower", "earth", "woman",
         "shield", "pattern", "hole", "dessert", "salt", "hope", "temple", "space",
         "serendipity", "bubble", "twilight", "growth", "hand", "limit", "outside",
-        "dawn", "sorrow", "stem", "cowardice", "sandbar", "dusk", "eyes", "life", "mind", "blossom", "labor", "voice", "honeydew", "unknown",
+        "sorrow", "stem", "cowardice", "sandbar", "dusk", "eyes", "life", "mind", "blossom", "labor", "voice", "honeydew", "unknown",
         "sunbeam", "home", "moment", "warrior", "day", "gum", "midday", "catharsis",
         "tongue", "haze", "birth", "afternoon", "pain", "wilderness", "lagoon",
         "planet", "arch"
@@ -49,9 +49,9 @@ struct WordList {
         "moonstone", "karma", "poets", "muse", "aurora", "Windermere", "Wicklow", "neon",
         "streetlight", "sapphire", "cat", "cheeks", "skies", "whisper", "storyline", "pen", "signature", "mirror", "soul",
         "memories", "collarbone", "ghost", "crown", "machine", "lightning", "trophies", "fireside",
-        "eyelids", "graveyard", "secrets", "predictions", "islands", "fables", "stardust", "promises", "headlines", "storyline",
+        "eyelids", "graveyard", "secrets", "predictions", "islands", "fables", "stardust", "promises", "headlines",
         "afternoon", "phantom", "currents", "spotlight", "cheerleaders", "fireworks", "daisies", "champion", "battle", "mistake",
-        "dreams", "storyline", "vows", "stars", "ashes", "petals", "stones", "tattoo", "windows", "thunder", "symphony", "wilderness",
+        "dreams", "vows", "stars", "ashes", "petals", "stones", "tattoo", "windows", "thunder", "symphony", "wilderness",
         "footprints", "rooftops", "shadow", "snowstorm"
       ]
     
@@ -63,7 +63,7 @@ struct WordList {
         "castle", "dungeon", "tower", "fog", "mist", "cloud", "wind", "thunder",
         "lightning", "rain", "storm", "leaf", "branch", "tree", "forest", "jack-o-lantern",
         "candle", "lantern", "flashlight", "darkness", "attic", "basement", "closet",
-        "mirror", "reflection", "shadow", "silhouette", "footstep", "whisper", "howl",
+        "mirror", "reflection", "silhouette", "footstep", "whisper", "howl",
         "screech", "hoot", "creak", "rattle", "clank", "thud", "boo", "cobweb",
         "dust", "bone", "skull", "eye", "fang", "claw"
       ]
@@ -82,16 +82,16 @@ struct WordList {
         "candy cane", "reindeer", "sleigh", "Santa", "elf", "workshop", "North Pole",
         "menorah", "dreidel", "gelt", "latke", "sufganiyot", "oil", "temple",
         "miracle", "shamash", "wax", "flame", "blessing", "prayer", "song", "game",
-        "gift", "night", "story", "tradition", "village", "town", "city", "square",
+        "night", "story", "tradition", "village", "town", "city", "square",
         "shop", "store", "market", "mall", "money", "coin", "dollar", "sale",
-        "shopping", "list", "carol", "music", "song", "singer", "choir", "bell",
+        "shopping", "list", "carol", "music", "singer", "choir",
         "chime", "ring", "sound", "echo", "voice", "laugh", "smile", "joy",
         "peace", "hope", "wish", "dream", "wonder", "magic", "sparkle", "shine",
         "glow", "twinkle", "flicker", "flash", "ray", "beam", "sun", "moon",
-        "sky", "cloud", "storm", "wind", "breeze", "chill", "frost", "crystal",
+        "sky", "cloud", "storm", "wind", "breeze", "chill", "crystal",
         "pearl", "silver", "gold", "metal", "glass", "wood", "cloth", "fabric",
-        "silk", "wool", "cotton", "fleece", "velvet", "ribbon", "lace", "pattern",
-        "design", "shape", "swirl", "spiral", "circle", "square", "heart"
+        "silk", "wool", "cotton", "fleece", "velvet", "lace", "pattern",
+        "design", "shape", "swirl", "spiral", "circle", "heart"
       ]
     
     static let naturenouns = [
@@ -105,7 +105,7 @@ struct WordList {
             "earth", "earthquake", "egg", "elephant", "elk", "elm", "feather", "fern",
             "field", "firefly", "fish", "flamingo", "flood", "flower", "fog", "forest",
             "fox", "frog", "frost", "garden", "geyser", "giraffe", "glacier", "gorilla",
-            "grass", "grasshopper", "grove", "ground", "groundhog", "grove", "habitat",
+            "grass", "grasshopper", "grove", "ground", "groundhog", "habitat",
             "hail", "harbor", "hawk", "hedgehog", "hill", "hippopotamus", "hive",
             "horizon", "hornet", "horse", "hummingbird", "hurricane", "hyena", "ice",
             "iguana", "insect", "island", "ivy", "jackal", "jaguar", "jellyfish",
@@ -146,18 +146,18 @@ struct WordList {
         "electrify", "roar", "squeeze", "grasp", "fragment", "catapult", "surrender",
         "march", "howl", "decay", "growl", "groan", "smell", "look", "forgive",
         "scream", "lungs", "weep", "shatter", "watch", "dance", "touch",
-        "show", "believe", "tell", "ask"
+        "show", "believe",
     ]
     
     static let swiftyverbs = [
         "whisper", "haunt", "paint", "ignite", "carve", "linger", "glow", "vibe", "sparkle",
         "echo", "grin", "crash", "bend", "roar", "shatter", "chase", "pierce", "shine",
-        "embrace", "crumble", "scream", "vanish", "explode", "collapse", "pulse", "collapse", "freeze", "collide",
+        "embrace", "crumble", "scream", "vanish", "explode", "collapse", "pulse", "freeze", "collide",
         "drift", "hiss", "gather", "tear", "sway", "howl", "sigh", "murmur",
-        "weave", "fall", "blaze", "weave", "rush", "etch", "glimmer", "swoon", "erupt", "ripple",
-        "reverberate", "swirl", "echo", "sink", "sweep", "twist", "devour", "tangle", "glow", "rush",
+        "weave", "fall", "blaze", "rush", "etch", "glimmer", "swoon", "erupt", "ripple",
+        "reverberate", "swirl", "sink", "sweep", "twist", "devour", "tangle",
         "burn", "whirl", "weep", "tremble", "flicker", "shimmer", "trace", "burst", "sprint", "crawl",
-        "fade", "slam", "soar", "roam", "scatter", "collapse", "wade", "breathe"
+        "fade", "slam", "soar", "roam", "scatter", "wade", "breathe"
       ]
     
     static let spookyverbs = [
@@ -168,7 +168,7 @@ struct WordList {
         "appear", "transform", "morph", "change", "disguise", "mask", "conceal",
         "reveal", "uncover", "discover", "enchant", "bewitch", "cast", "conjure",
         "summon", "banish", "hunt", "chase", "pursue", "escape", "flee",
-        "run", "hurry", "rush", "tiptoe", "creep", "sneak", "skulk", "prowl",
+        "run", "hurry", "rush", "tiptoe", "skulk", "prowl",
         "loom", "tower", "shadow", "darken", "dim", "glow", "shine",
         "flicker", "flash", "blink", "wink", "stare", "glare"
       ]
@@ -181,12 +181,12 @@ struct WordList {
         "light", "brighten", "decorate", "trim", "adorn", "embellish", "garnish",
         "arrange", "display", "show", "present", "give", "receive", "exchange",
         "share", "spread", "distribute", "deliver", "send", "mail", "post",
-        "address", "write", "sign", "seal", "stamp", "pack", "wrap", "tie",
+        "address", "write", "sign", "seal", "stamp", "pack", "tie",
         "secure", "tape", "glue", "stick", "attach", "connect", "join", "link",
         "bind", "fasten", "clip", "pin", "hang", "mount", "place", "position",
         "set", "adjust", "align", "center", "balance", "steady", "stabilize",
-        "protect", "guard", "watch", "observe", "see", "look", "view", "witness",
-        "celebrate", "party", "feast", "dine", "eat", "drink", "toast", "cheer",
+        "guard", "watch", "observe", "see", "look", "view", "witness",
+        "celebrate", "party", "feast", "dine", "eat", "drink", "cheer",
         "laugh", "smile", "sing", "carol", "chant", "hum", "whistle", "play",
         "dance", "skip", "jump", "hop", "slide", "glide", "skate", "ski",
         "sled", "ride", "travel", "journey", "venture", "explore", "discover",
@@ -196,8 +196,8 @@ struct WordList {
         "fall", "descend", "drop", "settle", "land", "rest", "pause", "stop",
         "wait", "anticipate", "expect", "hope", "wish", "dream", "imagine",
         "envision", "create", "make", "build", "construct", "craft", "shape",
-        "form", "mold", "design", "plan", "organize", "arrange", "sort", "stack",
-        "pile", "group", "gather", "assemble", "combine", "merge", "blend", "mix"
+        "form", "mold", "design", "plan", "organize", "sort", "stack",
+        "pile", "group", "assemble", "combine", "merge",
       ]
     
     static let natureverbs = [
@@ -220,31 +220,31 @@ struct WordList {
             "track", "transform", "travel", "trek", "trickle", "trumpet", "tunnel",
             "wade", "walk", "warm", "warp", "wash", "water", "wave", "weather", "weave",
             "web", "weed", "wiggle", "wilt", "wind", "wither", "wobble", "yawn", "yield",
-            "bloom", "blossom", "branch", "breeze", "burrow", "buzz", "call", "canter",
-            "chase", "chew", "chill", "chirp", "circle", "claw", "clear", "clutch",
+            "breeze", "call", "canter",
+            "chase", "chew", "chill", "circle", "claw", "clear", "clutch",
             "coil", "cool", "court", "cover", "cuddle", "curl", "dance", "dart", "dash",
-            "dive", "drag", "drift", "drip", "drum", "duck", "dwell", "eat", "echo",
-            "edge", "emerge", "erupt", "escape", "evolve", "expand", "explore", "fade",
-            "fall", "feed", "filter", "find", "fish", "flap", "flash", "flee",
-            "float", "flood", "flow", "fly", "follow", "forage", "form", "freeze",
-            "frolic", "gallop", "gather", "glow", "gnaw", "graze", "grow", "guard",
-            "guide", "gulp", "hang", "harvest", "hatch", "heal", "hear", "hide", "hiss",
-            "hit", "hoot", "hop", "hover", "howl", "huddle", "hunt", "hurry", "incubate",
-            "jump", "land", "lap", "lay", "leap", "lick", "lift", "light", "live",
-            "lodge", "loom", "lope", "lurk", "march", "mark", "melt", "migrate",
-            "mingle", "molt", "move", "munch", "nest", "nip", "nuzzle", "open", "pace",
-            "paddle", "pass", "pause", "peck", "perch", "play", "plow", "pluck", "poke",
-            "pollinate", "pounce", "pour", "prance", "prowl", "prune", "pull", "push", "quack", "race", "rain", "raise", "rest", "return", "rise", "roam",
-            "roar", "roll", "root", "roost", "rub", "run", "rush", "scatter", "scent",
-            "scratch", "scurry", "seek", "shake", "shed", "shine", "shiver", "shoot",
-            "shrink", "shuffle", "sing", "sink", "sit", "sleep", "slide", "slip",
-            "slither", "snap", "sniff", "soar", "splash", "spray", "spread", "spring",
-            "sprout", "squawk", "squeak", "squirm", "stamp", "stand", "stay",
-            "stretch", "strike", "swim", "swing", "swoop", "take", "thrive", "throw",
-            "thunder", "toss", "track", "trail", "trap", "travel", "tread",
-            "tremble", "trot", "tumble", "turn", "twine", "twist", "wade", "walk",
-            "wander", "warm", "wash", "watch", "water", "wave", "weave", "whistle",
-            "wiggle", "wind", "wipe", "work", "wrap", "wrinkle", "yawn", "yield"
+            "drag", "drift", "drum", "duck", "eat", "echo",
+            "edge", "erupt", "escape", "explore",
+            "find", "fish", "flap", "flash", "flee",
+            "follow", "form",
+            "frolic", "gather", "glow", "guard",
+            "guide", "gulp", "hang", "harvest", "heal", "hear", "hiss",
+            "hit", "hoot", "huddle", "hurry", "incubate",
+            "lap", "lick", "lift", "light",
+            "lodge", "loom", "lope", "lurk", "march", "mark", "melt",
+            "mingle", "munch", "nip", "nuzzle", "open", "pace",
+            "pass", "pause", "peck", "play", "pluck", "poke",
+            "prune", "quack", "race", "raise", "return",
+            "roll", "roost", "rub", "rush", "scent",
+            "scratch", "scurry", "seek", "shake",
+            "shuffle", "sit", "sleep", "slide", "slip",
+            "snap", "sniff", "spray",
+            "squeak", "squirm", "stamp", "stand", "stay",
+            "stretch", "strike", "swing", "throw",
+            "toss", "trail", "trap", "tread",
+            "tremble", "trot", "tumble", "turn", "twine", "twist",
+            "wander", "watch", "whistle",
+            "wipe", "work", "wrap", "wrinkle",
     ]
     
     static let adjectives = [
@@ -260,7 +260,7 @@ struct WordList {
         "unyielding", "bleak", "bewitched", "bruised", "cloudy", "dry", "electric", "fearless", "frozen", "funny", "glistening", "glossy",
         "growing", "hasty", "hollow", "hoarse", "hot", "hungry", "idle", "knowing",
         "leafy", "lost", "low", "melodic", "mild", "misty", "modest", "muddy",
-        "mysterious", "necessary", "new", "normal", "obvious", "old", "open", "plump",
+        "mysterious", "necessary", "new", "normal", "obvious", "old", "plump",
         "proud", "pure", "raw", "rich", "ripe", "sandy", "scarce", "shimmering",
         "slight", "small", "steel", "tender", "thorny", "tired", "twin", "useful",
         "vacant", "vivid", "weak", "weird", "wild", "wooden"
@@ -268,13 +268,13 @@ struct WordList {
     
     static let swiftyadjectives = [
         "lavender", "maroon", "scarlet", "golden", "crimson", "shattered", "faded", "vivid", "hazy", "burning",
-        "frantic", "twisted", "shattered", "bruised", "timeless", "mystical", "boundless", "radiant", "frozen",
+        "frantic", "twisted", "bruised", "timeless", "mystical", "boundless", "radiant", "frozen",
         "electric", "sacred", "reckless", "fleeting", "invisible", "untamed", "haunting", "wild", "mysterious",
         "silent", "eternal", "fierce", "tangled", "flawless", "glistening", "blinding", "broken", "soaring", "weightless",
-        "ephemeral", "brave", "tragic", "sweeping", "restless", "silken", "glowing", "bitter", "unforgiven", "fleeting",
-        "velvet", "hopeless", "reckless", "thunderous", "delicate", "ashen", "twinkling", "cold", "enchanted",
-        "breathless", "untouched", "silent", "vibrant", "distant", "graceful", "shadowed", "infinite", "exhausting", "faded",
-        "invisible", "intangible", "noble", "poetic"
+        "ephemeral", "brave", "tragic", "sweeping", "restless", "silken", "glowing", "bitter", "unforgiven",
+        "velvet", "hopeless", "thunderous", "delicate", "ashen", "twinkling", "cold", "enchanted",
+        "breathless", "untouched", "vibrant", "distant", "graceful", "shadowed", "infinite", "exhausting",
+        "intangible", "noble", "poetic"
       ]
     
     static let spookyadjectives = [
@@ -309,10 +309,10 @@ struct WordList {
         "memorable", "unforgettable", "remarkable", "notable", "significant",
         "important", "meaningful", "thoughtful", "considerate", "kind", "generous",
         "giving", "sharing", "caring", "loving", "friendly", "welcoming", "hospitable",
-        "gracious", "thankful", "grateful", "appreciative", "blessed", "fortunate",
+        "gracious", "thankful", "grateful", "appreciative", "fortunate",
         "lucky", "hopeful", "optimistic", "positive", "upbeat", "enthusiastic",
         "excited", "eager", "ready", "prepared", "organized", "neat", "tidy",
-        "clean", "fresh", "new", "novel", "modern", "current", "timely", "seasonal",
+        "clean", "fresh", "new", "novel", "modern", "current", "timely",
         "annual", "yearly", "regular", "consistent", "reliable", "steady", "stable",
         "secure", "safe", "protected", "sheltered", "covered", "wrapped", "bundled",
         "layered", "thick", "heavy", "substantial", "solid", "firm", "strong",
@@ -374,13 +374,13 @@ struct WordList {
     
     static let swiftyadverbs = [
         "brightly", "softly", "endlessly", "silently", "wildly", "recklessly", "bravely", "gently", "swiftly", "urgently",
-        "silently", "boldly", "tragically", "timelessly", "fiercely", "tenderly", "quietly", "endlessly", "constantly", "frantically",
-        "desperately", "hopelessly", "recklessly", "shamelessly", "boldly", "dangerously", "bravely", "fearlessly", "quickly", "barely",
-        "secretly", "eternally", "softly", "mysteriously", "silently", "vividly", "tenderly", "delicately", "coldly", "wildly",
-        "rapidly", "fearlessly", "boldly", "constantly", "frantically", "desperately", "endlessly", "bravely", "urgently", "quietly",
-        "patiently", "restlessly", "shamelessly", "softly", "quickly", "quietly", "softly", "tragically", "silently", "fiercely",
-        "bravely", "endlessly", "softly", "rapidly", "coldly", "vividly", "secretly", "timelessly", "tragically", "desperately",
-        "hopelessly", "wildly", "boldly", "fiercely"
+        "boldly", "tragically", "timelessly", "fiercely", "tenderly", "quietly", "constantly", "frantically",
+        "desperately", "hopelessly", "shamelessly", "dangerously", "fearlessly", "quickly", "barely",
+        "secretly", "eternally", "mysteriously", "vividly", "delicately", "coldly",
+        "rapidly",
+        "patiently", "restlessly",
+
+
       ]
     
     static let spookyadverbs =  [
@@ -421,7 +421,7 @@ struct WordList {
         "appreciatively", "fortunately", "luckily", "hopefully", "optimistically",
         "positively", "enthusiastically", "excitedly", "eagerly", "readily",
         "preparedly", "organizedly", "neatly", "tidily", "cleanly", "freshly",
-        "newly", "currently", "timely", "seasonally", "annually", "yearly",
+        "newly", "currently", "timely", "annually", "yearly",
         "regularly", "consistently", "reliably", "steadily", "stably", "securely",
         "safely", "protectively", "shelteringly", "coveredly", "wrappedly",
         "bundledly", "layeredly", "thickly", "heavily", "substantially", "solidly",
