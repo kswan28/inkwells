@@ -84,56 +84,13 @@ struct ContentView: View {
         
         let selectedPuzzleSet = customPuzzleSettings.first?.selectedPuzzleSet ?? "classic 🎲"
         
-        // Reset seasonal puzzle types to classic
-        let puzzleType = selectedPuzzleSet == "spooky 👻" || selectedPuzzleSet == "merry ☃️" ? "classic 🎲" : selectedPuzzleSet
+        // Seasonal styles go back to classic once their season is over
+        let puzzleType = PuzzleTheme.theme(for: selectedPuzzleSet).isInSeason() ? selectedPuzzleSet : PuzzleTheme.classic.id
         
         let seed = dateString.utf8.reduce(0) { ($0 << 8) | Int($1) }
         var generator = SeededRandomNumberGenerator(seed: seed)
         
-        var wordList: [Word] = []
-        
-        switch puzzleType {
-        case "spooky 👻":
-            wordList += Array(WordList.common.shuffled(using: &generator).prefix(5)).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.spookynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.spookyverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.spookyadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.spookyadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "swifty 😻":
-            wordList += Array(WordList.common.shuffled(using: &generator).prefix(5)).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.swiftynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.swiftyverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.swiftyadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.swiftyadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "merry ☃️":
-            wordList += Array(WordList.common.shuffled(using: &generator).prefix(5)).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.merrynouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.merryverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.merryadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.merryadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        case "nature 🌳":
-            wordList += Array(WordList.common.shuffled(using: &generator).prefix(5)).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.naturenouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.natureverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.natureadjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.natureadverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        default:
-            wordList += Array(WordList.common.shuffled(using: &generator).prefix(5)).map { Word(text: $0, type: .common) }
-            wordList += Array(WordList.nouns.shuffled(using: &generator).prefix(4)).map { Word(text: $0, type: .noun) }
-            wordList += Array(WordList.verbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .verb) }
-            wordList += Array(WordList.adjectives.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adjective) }
-            wordList += Array(WordList.suffixes.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .suffix) }
-            wordList += Array(WordList.adverbs.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .adverb) }
-            wordList += Array(WordList.prepositions.shuffled(using: &generator).prefix(2)).map { Word(text: $0, type: .preposition) }
-        }
+        let wordList = WordList.dailyWords(for: PuzzleTheme.theme(for: puzzleType), using: &generator)
         
         let tilesPerRow = 3
         let rows = 5
