@@ -296,37 +296,9 @@ struct GameViewNoDrawing2: View {
 //    }
     
     private func getPuzzleOfTheDay(puzzleType: String) -> InkwellEntryModel {
-        let dateFormatter = DateFormatter()
-        dateFormatter.dateFormat = "yyyyMMdd"
-        let dateString = dateFormatter.string(from: entry.date)
-        
-        // Use the passed puzzleType instead of fetching from customPuzzleSettings
-        // let puzzleType = customPuzzleSettings.first?.selectedPuzzleSet ?? "classic 🎲"
-        
-        // Use a more robust seed generation method
-        let seed = dateString.utf8.reduce(0) { ($0 << 8) | Int($1) }
-        var generator = SeededRandomNumberGenerator(seed: seed)
-        
-        let wordList = WordList.dailyWords(for: PuzzleTheme.theme(for: puzzleType), using: &generator)
-        
-        // Generate tile locations in a cluster at the center of the screen
-        let tilesPerRow = 3
-        let rows = 5
-        let spacing = 0.005 // 2% of screen width/height
-        let tileWidth = (0.5 - (Double(tilesPerRow + 1) * spacing)) / Double(tilesPerRow)
-        let tileHeight = tileWidth / 2 // Assuming tile height is half of its width
-        let clusterWidth = Double(tilesPerRow) * tileWidth + (Double(tilesPerRow - 1) * spacing)
-        let clusterHeight = Double(rows) * tileHeight + (Double(rows - 1) * spacing)
-
-        let centerX = 0.6
-        let centerY = 0.38
-
-        let tileLocations = wordList.enumerated().map { (index, word) in
-            let row = index / tilesPerRow
-            let column = index % tilesPerRow
-            let xPercentage = centerX - (clusterWidth / 2) + (Double(column) * (tileWidth + spacing))
-            let yPercentage = centerY - (clusterHeight / 2) + (Double(row) * (tileHeight + spacing))
-            return TileLocation(id: UUID(), xPercentage: xPercentage, yPercentage: yPercentage)
+        let wordList = DailyInkwell.words(for: PuzzleTheme.theme(for: puzzleType), on: entry.date)
+        let tileLocations = DailyInkwell.startingPlaces(count: wordList.count).map {
+            TileLocation(id: UUID(), xPercentage: $0.x, yPercentage: $0.y)
         }
         
         // Initialize empty path data

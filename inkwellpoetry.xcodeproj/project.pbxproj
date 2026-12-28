@@ -13,6 +13,7 @@
 		C001234D2C86458F00DE0A7B /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C001234C2C86458F00DE0A7B /* Preview Assets.xcassets */; };
 		C00123542C8645C200DE0A7B /* InkwellEntryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00123532C8645C200DE0A7B /* InkwellEntryModel.swift */; };
 		C00123582C8646EF00DE0A7B /* WordList.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00123572C8646EF00DE0A7B /* WordList.swift */; };
+		5CD40CFEA2185899C81E8CB4 /* DailyInkwell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 748C021EEF21EB27F93BAED6 /* DailyInkwell.swift */; };
 		C001235A2C8684E000DE0A7B /* ArchiveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C00123592C8684E000DE0A7B /* ArchiveView.swift */; };
 		C001235E2C8CF58500DE0A7B /* FontHelper.swift in Sources */ = {isa = PBXBuildFile; fileRef = C001235D2C8CF58500DE0A7B /* FontHelper.swift */; };
 		C001236F2C8E51E100DE0A7B /* TextModalComponent.swift in Sources */ = {isa = PBXBuildFile; fileRef = C001236E2C8E51E100DE0A7B /* TextModalComponent.swift */; };
@@ -37,9 +38,13 @@
 		C0B586762C97AA6F0020FE7A /* GameViewNoDrawing2.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0B586752C97AA6F0020FE7A /* GameViewNoDrawing2.swift */; };
 		C0D2D3172CA1053D00C79D68 /* CustomPuzzleSettingsModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0D2D3162CA1053D00C79D68 /* CustomPuzzleSettingsModel.swift */; };
 		1A9E0C022F0A1B0000ABCDEF /* ReviewPromptRule.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9E0C012F0A1B0000ABCDEF /* ReviewPromptRule.swift */; };
+		9579E8378F8F9E6E0795B667 /* ReminderTime.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0FA89475376728DD22355B20 /* ReminderTime.swift */; };
 		1A9E0C062F0A1B0000ABCDEF /* PuzzleThemeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9E0C052F0A1B0000ABCDEF /* PuzzleThemeTests.swift */; };
 		1A9E0C082F0A1B0000ABCDEF /* WordListTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9E0C072F0A1B0000ABCDEF /* WordListTests.swift */; };
 		1A9E0C0A2F0A1B0000ABCDEF /* ReviewPromptRuleTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A9E0C092F0A1B0000ABCDEF /* ReviewPromptRuleTests.swift */; };
+		32B33CC6283E1EFA80FD8E48 /* SavedInkwellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 079014EB25AB4A9E4E6484C1 /* SavedInkwellTests.swift */; };
+		14FA230F38C6F520E0345444 /* ReminderTimeTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = CEE6A435CD17227DE49CAA18 /* ReminderTimeTests.swift */; };
+		939BF1550A13C9E4CC31DBC5 /* DailyInkwellTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2A761E814045C2605C5DCAE4 /* DailyInkwellTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -60,6 +65,7 @@
 		C001234C2C86458F00DE0A7B /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		C00123532C8645C200DE0A7B /* InkwellEntryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InkwellEntryModel.swift; sourceTree = "<group>"; };
 		C00123572C8646EF00DE0A7B /* WordList.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordList.swift; sourceTree = "<group>"; };
+		748C021EEF21EB27F93BAED6 /* DailyInkwell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyInkwell.swift; sourceTree = "<group>"; };
 		C00123592C8684E000DE0A7B /* ArchiveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArchiveView.swift; sourceTree = "<group>"; };
 		C001235D2C8CF58500DE0A7B /* FontHelper.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FontHelper.swift; sourceTree = "<group>"; };
 		C00123602C8CF61100DE0A7B /* Arvo-Bold.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Arvo-Bold.ttf"; sourceTree = "<group>"; };
@@ -93,10 +99,14 @@
 		C0B586DC2C97CEB20020FE7A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		C0D2D3162CA1053D00C79D68 /* CustomPuzzleSettingsModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CustomPuzzleSettingsModel.swift; sourceTree = "<group>"; };
 		1A9E0C012F0A1B0000ABCDEF /* ReviewPromptRule.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPromptRule.swift; sourceTree = "<group>"; };
+		0FA89475376728DD22355B20 /* ReminderTime.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderTime.swift; sourceTree = "<group>"; };
 		1A9E0C032F0A1B0000ABCDEF /* inkwellpoetryTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = inkwellpoetryTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		1A9E0C052F0A1B0000ABCDEF /* PuzzleThemeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PuzzleThemeTests.swift; sourceTree = "<group>"; };
 		1A9E0C072F0A1B0000ABCDEF /* WordListTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WordListTests.swift; sourceTree = "<group>"; };
 		1A9E0C092F0A1B0000ABCDEF /* ReviewPromptRuleTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReviewPromptRuleTests.swift; sourceTree = "<group>"; };
+		079014EB25AB4A9E4E6484C1 /* SavedInkwellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedInkwellTests.swift; sourceTree = "<group>"; };
+		CEE6A435CD17227DE49CAA18 /* ReminderTimeTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReminderTimeTests.swift; sourceTree = "<group>"; };
+		2A761E814045C2605C5DCAE4 /* DailyInkwellTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DailyInkwellTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -204,6 +214,7 @@
 			children = (
 				C001235D2C8CF58500DE0A7B /* FontHelper.swift */,
 				1A9E0C012F0A1B0000ABCDEF /* ReviewPromptRule.swift */,
+				0FA89475376728DD22355B20 /* ReminderTime.swift */,
 			);
 			path = HelpersExtensions;
 			sourceTree = "<group>";
@@ -225,6 +236,7 @@
 				C00123532C8645C200DE0A7B /* InkwellEntryModel.swift */,
 				C0D2D3162CA1053D00C79D68 /* CustomPuzzleSettingsModel.swift */,
 				C00123572C8646EF00DE0A7B /* WordList.swift */,
+				748C021EEF21EB27F93BAED6 /* DailyInkwell.swift */,
 				C00123802C8E6E8E00DE0A7B /* inkwell.json */,
 				C001237A2C8E54AD00DE0A7B /* DeviceModels.json */,
 				C025078A2CB1FC1F00BD5C46 /* popper.json */,
@@ -238,6 +250,9 @@
 				1A9E0C052F0A1B0000ABCDEF /* PuzzleThemeTests.swift */,
 				1A9E0C072F0A1B0000ABCDEF /* WordListTests.swift */,
 				1A9E0C092F0A1B0000ABCDEF /* ReviewPromptRuleTests.swift */,
+				079014EB25AB4A9E4E6484C1 /* SavedInkwellTests.swift */,
+				CEE6A435CD17227DE49CAA18 /* ReminderTimeTests.swift */,
+				2A761E814045C2605C5DCAE4 /* DailyInkwellTests.swift */,
 			);
 			path = inkwellpoetryTests;
 			sourceTree = "<group>";
@@ -376,7 +391,9 @@
 				C025078D2CB2009A00BD5C46 /* AnimationView.swift in Sources */,
 				C00123792C8E544800DE0A7B /* MailView.swift in Sources */,
 				C00123582C8646EF00DE0A7B /* WordList.swift in Sources */,
+				5CD40CFEA2185899C81E8CB4 /* DailyInkwell.swift in Sources */,
 				1A9E0C022F0A1B0000ABCDEF /* ReviewPromptRule.swift in Sources */,
+				9579E8378F8F9E6E0795B667 /* ReminderTime.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -387,6 +404,9 @@
 				1A9E0C062F0A1B0000ABCDEF /* PuzzleThemeTests.swift in Sources */,
 				1A9E0C082F0A1B0000ABCDEF /* WordListTests.swift in Sources */,
 				1A9E0C0A2F0A1B0000ABCDEF /* ReviewPromptRuleTests.swift in Sources */,
+				32B33CC6283E1EFA80FD8E48 /* SavedInkwellTests.swift in Sources */,
+				14FA230F38C6F520E0345444 /* ReminderTimeTests.swift in Sources */,
+				939BF1550A13C9E4CC31DBC5 /* DailyInkwellTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -549,7 +569,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.9;
+				MARKETING_VERSION = 1.0.10;
 				PRODUCT_BUNDLE_IDENTIFIER = com.kswan.inkwellpoetry;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
@@ -581,7 +601,7 @@
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.0.9;
+				MARKETING_VERSION = 1.0.10;
 				PRODUCT_BUNDLE_IDENTIFIER = com.kswan.inkwellpoetry;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SWIFT_EMIT_LOC_STRINGS = YES;
