@@ -7,7 +7,10 @@ struct ContentView: View {
     @Environment(\.colorScheme) private var colorScheme
     @Query private var entries: [InkwellEntryModel]
     @Query private var customPuzzleSettings: [CustomPuzzleSettingsModel]
+    @Query private var reminders: [Reminder]
     @State private var contentOpacity: CGFloat = 0.0
+    @State private var today = Date()
+    @State private var isShowingHome = false
     
     var body: some View {
         NavigationStack {
@@ -55,64 +58,50 @@ struct ContentView: View {
                     }
                 }
                 .onAppear {
+                    isShowingHome = true
+                    startNewDayIfNeeded()
                     withAnimation(.easeIn(duration: 0.75)) {
                                           contentOpacity = 1.0
                                       }
+                }
+                .onDisappear {
+                    isShowingHome = false
+                }
+                .task {
+                    let atNoon = reminders.filter { $0.hour == 12 && $0.isAM == false }
+                    await ReminderTime.fixScheduledReminders(noonIDs: Set(atNoon.compactMap(\.notificationID)))
+                }
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.didBecomeActiveNotification)) { _ in
+                    startNewDayIfNeeded()
+                }
+                .onReceive(NotificationCenter.default.publisher(for: UIApplication.significantTimeChangeNotification)) { _ in
+                    startNewDayIfNeeded()
                 }
             }
         }
     }
     
-    private func checkAndCreateTodayEntry() {
-        let today = Calendar.current.startOfDay(for: Date())
-        if !entries.contains(where: { Calendar.current.isDate($0.date, inSameDayAs: today) }) {
-            let newEntry = getPuzzleOfTheDay()
-            modelContext.insert(newEntry)
-            try? modelContext.save()
+    /// The app can stay open overnight. A new day starts on this page only,
+    /// so a poem doesn't change while someone is writing it.
+    private func startNewDayIfNeeded() {
+        if isShowingHome && !Calendar.current.isDateInToday(today) {
+            today = Date()
         }
     }
     
     private func getTodayEntry() -> InkwellEntryModel? {
-        let today = Calendar.current.startOfDay(for: Date())
         return entries.first(where: { Calendar.current.isDate($0.date, inSameDayAs: today) })
     }
     
     private func getPuzzleOfTheDay() -> InkwellEntryModel {
-        let dateFormatter = DateFormatter()
-        dateFormatter.dateFormat = "yyyyMMdd"
-        let dateString = dateFormatter.string(from: Date())
-        
-        let selectedPuzzleSet = customPuzzleSettings.first?.selectedPuzzleSet ?? "classic 🎲"
-        
-        // Seasonal styles go back to classic once their season is over
-        let puzzleType = PuzzleTheme.theme(for: selectedPuzzleSet).isInSeason() ? selectedPuzzleSet : PuzzleTheme.classic.id
-        
-        let seed = dateString.utf8.reduce(0) { ($0 << 8) | Int($1) }
-        var generator = SeededRandomNumberGenerator(seed: seed)
-        
-        let wordList = WordList.dailyWords(for: PuzzleTheme.theme(for: puzzleType), using: &generator)
-        
-        let tilesPerRow = 3
-        let rows = 5
-        let spacing = 0.005
-        let tileWidth = (0.5 - (Double(tilesPerRow + 1) * spacing)) / Double(tilesPerRow)
-        let tileHeight = tileWidth / 2
-        let clusterWidth = Double(tilesPerRow) * tileWidth + (Double(tilesPerRow - 1) * spacing)
-        let clusterHeight = Double(rows) * tileHeight + (Double(rows - 1) * spacing)
-
-        let centerX = 0.6
-        let centerY = 0.38
-
-        let tileLocations = wordList.enumerated().map { (index, word) in
-            let row = index / tilesPerRow
-            let column = index % tilesPerRow
-            let xPercentage = centerX - (clusterWidth / 2) + (Double(column) * (tileWidth + spacing))
-            let yPercentage = centerY - (clusterHeight / 2) + (Double(row) * (tileHeight + spacing))
-            return TileLocation(id: UUID(), xPercentage: xPercentage, yPercentage: yPercentage)
+        let puzzleType = DailyInkwell.startingStyle(saved: customPuzzleSettings.first?.selectedPuzzleSet, on: today)
+        let wordList = DailyInkwell.words(for: PuzzleTheme.theme(for: puzzleType), on: today)
+        let tileLocations = DailyInkwell.startingPlaces(count: wordList.count).map {
+            TileLocation(id: UUID(), xPercentage: $0.x, yPercentage: $0.y)
         }
         
         let pathData: [PathData] = []
-        return InkwellEntryModel(date: Date(), wordList: wordList, tileLocations: tileLocations, pathData: pathData, puzzleType: puzzleType)
+        return InkwellEntryModel(date: today, wordList: wordList, tileLocations: tileLocations, pathData: pathData, puzzleType: puzzleType)
     }
 }
 

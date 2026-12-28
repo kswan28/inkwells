@@ -369,10 +369,7 @@ struct RemindersView: View {
 //        content.categoryIdentifier = "REMINDER_CATEGORY"
         
         for day in selectedDays {
-            var dateComponents = DateComponents()
-            dateComponents.hour = (isAM ? selectedHour : selectedHour + 12) % 24
-            dateComponents.minute = selectedMinute
-            dateComponents.weekday = day + 1 // Sunday is 1, Monday is 2, etc.
+            let dateComponents = ReminderTime.components(day: day, hour: selectedHour, minute: selectedMinute, isAM: isAM)
             
             let trigger = UNCalendarNotificationTrigger(dateMatching: dateComponents, repeats: true)
             let request = UNNotificationRequest(identifier: UUID().uuidString, content: content, trigger: trigger)

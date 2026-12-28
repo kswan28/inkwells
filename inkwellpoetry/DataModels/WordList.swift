@@ -736,7 +736,8 @@ struct SeasonDates {
     let endDay: Int
 
     func contains(_ date: Date) -> Bool {
-        let calendar = Calendar.current
+        // Not Calendar.current: December is another month number on phones set to the Islamic or Persian calendar
+        let calendar = Calendar(identifier: .gregorian)
         let today = calendar.component(.month, from: date) * 100 + calendar.component(.day, from: date)
         let start = startMonth * 100 + startDay
         let end = endMonth * 100 + endDay
